@@ -24,4 +24,4 @@ All page copy and job listings come from the original site and live in `lib/arti
 
 ## Media
 
-Built as a student assignment. Some photos are linked from boundless.com's CDN for study purposes only and are not licensed for publishing; swap them in `lib/site.ts` (`media`) before any public launch. The hero video is a free Pexels clip.
+All photos and the hero video are stored in `public/media`, compressed (photos are WebP at 44–109 KB each; the video is 386 KB, with a 136 KB version for phones). Everything is free to use: photos from Pexels and Unsplash, and the hero clip from Pexels. To swap a picture, replace the file in `public/media` or edit `media` in `lib/site.ts`.

@@ -14,21 +14,20 @@ export const contact = {
   hours: '09:00 am to 06:00 pm',
 }
 
-const W = 'https://cdn.prod.website-files.com/'
 export const media = {
-  heroVideo: 'https://videos.pexels.com/video-files/30512228/13072292_1280_720_30fps.mp4',
-  heroPoster: 'https://images.pexels.com/videos/30512228/pexels-photo-30512228.jpeg?auto=compress&cs=tinysrgb&w=1600',
-  families: W + '689e09427059afed9bd7b4a5/68d31d80e4ddecf1d90b241a_e68b1daf0ee9bbb7a3738566f02ab315_families.avif',
-  businesses: W + '689e09427059afed9bd7b4a5/68d31db401ce0fe5d517ac98_businesses-p-1600.avif',
-  professionals: W + '689e09427059afed9bd7b4a5/68d31ddaf137d50574eb26b1_855d765b120dad3953b385906034771b_professionals.avif',
-  meeting: W + '689e09427059afed9bd7b4a5/68d1ebde4a1ebbe8e11397c4_home-business-p-1600.avif',
-  family: W + '689e09427059afed9bd7b4a5/68d1ed5f0f4ecf1ac7cfb451_home-individuals-p-1600.avif',
-  couple: W + '68a3050860dd863f875cffa9/690e76dcdb4d2d1d127d32fa_68dac4d9ff626686b39d1771_kateryna-hliznitsova-4nPxYvWubBg-unsplash.jpeg',
-  airport: W + '68a3050860dd863f875cffa9/690e75ff82dd2467f36ae251_68dae2a9667b36a9f83f6d70_virgyl-sowah-2WbUyZtqrKA-unsplash.jpeg',
-  construction: W + '68a3050860dd863f875cffa9/690e76dae994fccdc788a063_68db09a47e61cb8ae390f391_thisisengineering-CUA-_IGpXXo-unsplash.jpeg',
-  flags: W + '68a3050860dd863f875cffa9/690e760353f90e383a9dc8cf_68db06e29a5187fdec66a3c9_bodega--UVGK2HtouY-unsplash_edit.jpeg',
-  subway: W + '68a3050860dd863f875cffa9/690e76de189ae235fc6a5f6e_68db1ad73d00084a9f50c7bb_eduard-delputte-Qm1HEHK_Jks-unsplash.jpeg',
-  topo: W + '689e09427059afed9bd7b4a5/6afed857b76d5eaba952dfef_boundles-topo-background.jpg',
+  heroVideo: '/media/hero.mp4',
+  heroVideoMobile: '/media/hero-mobile.mp4',
+  heroPoster: '/media/hero-poster.webp',
+  families: '/media/families.webp',
+  businesses: '/media/businesses.webp',
+  professionals: '/media/professionals.webp',
+  meeting: '/media/meeting.webp',
+  family: '/media/family.webp',
+  couple: '/media/couple.webp',
+  airport: '/media/airport.webp',
+  construction: '/media/construction.webp',
+  flags: '/media/flags.webp',
+  subway: '/media/subway.webp',
 }
 
 const visaBase = '/visa-and-immigration-services/'

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Icon } from './Icon'
 
-export function HeroVideo({ src, poster, fallback }: { src: string; poster: string; fallback: string }) {
+export function HeroVideo({ src, mobileSrc, poster, fallback }: { src: string; mobileSrc: string; poster: string; fallback: string }) {
   const ref = useRef<HTMLVideoElement>(null)
   const [playing, setPlaying] = useState(true)
   const [failed, setFailed] = useState(false)
@@ -17,6 +17,7 @@ export function HeroVideo({ src, poster, fallback }: { src: string; poster: stri
       return
     }
     v.muted = true
+    if (window.matchMedia('(max-width: 767px)').matches && !v.src.endsWith(mobileSrc)) v.src = mobileSrc
     const start = () => v.play().catch(() => {})
     const onVisible = () => !document.hidden && v.dataset.user !== 'paused' && start()
     start()
@@ -26,7 +27,7 @@ export function HeroVideo({ src, poster, fallback }: { src: string; poster: stri
       v.removeEventListener('canplay', start)
       document.removeEventListener('visibilitychange', onVisible)
     }
-  }, [])
+  }, [mobileSrc])
 
   const toggle = () => {
     const v = ref.current

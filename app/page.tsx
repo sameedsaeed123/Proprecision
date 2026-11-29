@@ -18,7 +18,7 @@ export default function Home() {
     <>
       <section className="px-2 pt-2 sm:px-4 sm:pt-4">
         <div className="relative isolate flex min-h-[calc(100svh-8.5rem)] items-center overflow-hidden rounded-[14px] bg-navy lg:min-h-[44rem]">
-          <HeroVideo src={media.heroVideo} poster={media.heroPoster} fallback={media.airport} />
+          <HeroVideo src={media.heroVideo} mobileSrc={media.heroVideoMobile} poster={media.heroPoster} fallback={media.airport} />
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgb(10_15_28/0.25),rgb(10_15_28/0.7))]" />
           <div className="wrap relative py-24 text-center">
             <p className="eyebrow eyebrow-pill animate-rise bg-navy/30 text-gold backdrop-blur">Start your journey · Dubai since 1998</p>
@@ -133,7 +133,7 @@ export default function Home() {
       </section>
 
       <section className="relative isolate overflow-hidden bg-navy py-24 lg:py-32">
-        <Image src={media.topo} alt="" fill sizes="100vw" className="-z-10 object-cover opacity-[0.12] mix-blend-luminosity" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[repeating-radial-gradient(circle_at_85%_10%,transparent_0_34px,rgb(200_164_78/0.09)_34px_35px)]" />
         <div className="wrap">
           <p className="eyebrow eyebrow-pill text-gold">Client testimonials</p>
           <h2 className="mt-5 max-w-xl text-lg text-white/70">What customers say about ProPrecision Consultancy. Our qualified and dependable consultants help you get the most out of your immigration.</h2>
