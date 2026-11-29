@@ -21,7 +21,6 @@ export default async function VisaPage({ params }: { params: Promise<{ slug: str
     <ArticlePage
       kind="split"
       article={articles[slug]}
-      eyebrow={`${nav.label} visa & immigration`}
       image={nav.image!}
       crumbs={[{ label: 'Home', href: '/' }, { label: 'Visa & Immigration' }, { label: nav.label }]}
       sideTitle="Visa & Immigration"

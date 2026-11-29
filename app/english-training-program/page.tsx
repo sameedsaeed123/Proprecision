@@ -11,7 +11,6 @@ export default function EnglishPage() {
       kind="article"
       meta={[{ label: 'Program', value: 'English training' }, { label: 'Levels', value: 'Beginner to advanced' }, { label: 'Office', value: 'Al Garhoud, Dubai' }]}
       article={articles['english-training-program']}
-      eyebrow="Language training"
       image={media.subway}
       crumbs={[{ label: 'Home', href: '/' }, { label: 'Programs' }, { label: 'English Training Program' }]}
       sideTitle="Programs"

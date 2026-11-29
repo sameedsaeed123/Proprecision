@@ -12,7 +12,7 @@ export default async function ApplyPage({ searchParams }: { searchParams: Promis
   const role = job ? `${job}${country ? ` (${country})` : ''}` : ''
   return (
     <>
-      <PageHero kind="split" image={media.construction} eyebrow="Careers" title={role ? `Apply: ${job}` : 'Apply for a job'} lede={role ? `Recruitment for ${role}. Send your details and our team replies with the next steps.` : 'Send your details and our recruitment team replies with the next steps.'} crumbs={[{ label: 'Home', href: '/' }, { label: 'Careers' }, { label: 'Apply' }]} cta={{ label: 'Fill in the form', href: '#form' }} />
+      <PageHero kind="split" image={media.construction} title={role ? `Apply: ${job}` : 'Apply for a job'} lede={role ? `Recruitment for ${role}. Send your details and our team replies with the next steps.` : 'Send your details and our recruitment team replies with the next steps.'} crumbs={[{ label: 'Home', href: '/' }, { label: 'Careers' }, { label: 'Apply' }]} cta={{ label: 'Fill in the form', href: '#form' }} />
       <section className="wrap grid gap-12 py-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)] lg:py-24">
         <div>
           <h2 className="display text-[clamp(2.4rem,4vw,3.5rem)]">Send your application</h2>

@@ -13,7 +13,8 @@ const columns = [
 
 export function Footer() {
   return (
-    <footer className="bg-navy text-white">
+    <footer className="relative isolate overflow-hidden bg-navy text-white">
+      <div aria-hidden="true" className="contours -z-10 [--cx:0%] [--cy:0%] [--cr:45%]" />
       <div className="wrap grid gap-12 border-b border-white/10 py-16 lg:grid-cols-[1.1fr_2fr] lg:gap-20">
         <div>
           <Link href="/" className="inline-block rounded-xl bg-white px-4 py-3" aria-label="ProPrecision Consultancy Services, home">

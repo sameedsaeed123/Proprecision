@@ -6,7 +6,8 @@ import { Icon } from './Icon'
 
 export function CtaBand({ title = 'Get your free assessment today', button = 'Send a message' }: { title?: string; button?: string }) {
   return (
-    <section className="bg-gold">
+    <section className="relative isolate overflow-hidden bg-gold">
+      <div aria-hidden="true" className="contours -z-10 [--cx:100%] [--cy:50%] [--cr:55%] [--cl:rgb(10_15_28/0.13)]" />
       <div className="wrap flex flex-col gap-8 py-16 md:flex-row md:items-center md:gap-10 lg:py-20">
         <h2 className="display shrink-0 text-[clamp(2.6rem,5.5vw,4.5rem)] text-navy">{title}</h2>
         <span aria-hidden="true" className="hidden h-px flex-1 bg-navy/40 md:block" />
@@ -21,8 +22,7 @@ export function Faq() {
     <section className="py-24 lg:py-32">
       <div className="wrap">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="eyebrow eyebrow-pill">Frequently asked questions</p>
-          <h2 className="display mt-6 text-[clamp(2.6rem,5vw,4.25rem)]">Got questions? We have answers.</h2>
+          <h2 className="display text-[clamp(2.6rem,5vw,4.25rem)] [text-wrap:balance]">Questions people ask before they move</h2>
         </div>
         <div className="mx-auto mt-12 max-w-4xl rounded-3xl bg-sand p-3 sm:p-5">
           {faqs.map((f, i) => (
@@ -48,7 +48,7 @@ export function Faq() {
 
 type Crumb = { label: string; href?: string }
 export type HeroKind = 'band' | 'split' | 'article'
-type HeroProps = { kind?: HeroKind; eyebrow: string; title: string; lede?: string; image?: string; crumbs: Crumb[]; meta?: { label: string; value: string }[]; cta?: { label: string; href: string } }
+type HeroProps = { kind?: HeroKind; title: string; lede?: string; image?: string; crumbs: Crumb[]; meta?: { label: string; value: string }[]; cta?: { label: string; href: string } }
 
 function Crumbs({ crumbs }: { crumbs: Crumb[] }) {
   return (
@@ -74,13 +74,12 @@ function HeroActions({ cta }: { cta?: { label: string; href: string } }) {
   )
 }
 
-export function PageHero({ kind = 'band', eyebrow, title, lede, image, crumbs, meta, cta }: HeroProps) {
+export function PageHero({ kind = 'band', title, lede, image, crumbs, meta, cta }: HeroProps) {
   if (kind === 'split' && image)
     return (
       <section className="wrap grid items-center gap-12 py-12 lg:grid-cols-2 lg:gap-16 lg:py-20">
         <div className="animate-rise">
           <Crumbs crumbs={crumbs} />
-          <p className="eyebrow eyebrow-pill mt-8">{eyebrow}</p>
           <h1 className="display mt-6 text-[clamp(3.2rem,6.5vw,6rem)]">{title}</h1>
           {lede && <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">{lede}</p>}
           <HeroActions cta={cta} />
@@ -107,8 +106,7 @@ export function PageHero({ kind = 'band', eyebrow, title, lede, image, crumbs, m
           </div>
           <div className="animate-rise order-1 lg:order-2">
             <Crumbs crumbs={crumbs} />
-            <p className="eyebrow eyebrow-pill mt-8">{eyebrow}</p>
-            <h1 className="display mt-6 max-w-4xl text-[clamp(3.2rem,6.5vw,6rem)]">{title}</h1>
+              <h1 className="display mt-6 max-w-4xl text-[clamp(3.2rem,6.5vw,6rem)]">{title}</h1>
             {lede && <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{lede}</p>}
           </div>
         </div>
@@ -125,11 +123,10 @@ export function PageHero({ kind = 'band', eyebrow, title, lede, image, crumbs, m
   return (
     <section className="px-2 pt-2 sm:px-4 sm:pt-4">
       <div className="relative overflow-hidden rounded-[14px] bg-sand">
-        <div aria-hidden="true" className="absolute -right-24 -top-24 size-96 rounded-full bg-gold/20 blur-3xl" />
+        <div aria-hidden="true" className="contours [--cl:rgb(138_109_42/0.18)] [--cr:60%]" />
         <div className="wrap animate-rise relative py-16 lg:py-24">
           <Crumbs crumbs={crumbs} />
-          <p className="eyebrow eyebrow-pill mt-8">{eyebrow}</p>
-          <h1 className="display mt-6 max-w-5xl text-[clamp(3.2rem,8vw,7.5rem)]">{title}</h1>
+          <h1 className="display mt-6 max-w-5xl text-[clamp(3.2rem,8vw,6rem)] [text-wrap:balance]">{title}</h1>
           {lede && <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{lede}</p>}
           <HeroActions cta={cta} />
         </div>
@@ -190,9 +187,8 @@ export function Sidebar({ title, links, current, extra }: { title: string; links
         </div>
       )}
       <div className="relative overflow-hidden rounded-2xl bg-navy p-8 text-white">
-        <div aria-hidden="true" className="absolute -right-16 -top-16 size-48 rounded-full bg-gold/15 blur-2xl" />
-        <p className="eyebrow text-gold">Quick contact</p>
-        <p className="mt-3 font-serif text-3xl leading-tight">How can we help?</p>
+        <div aria-hidden="true" className="contours [--cr:90%]" />
+        <p className="font-serif text-3xl leading-tight">How can we help?</p>
         <p className="mt-2 text-sm text-white/65">If you need any help, feel free to contact us.</p>
         <div className="mt-6 grid gap-3 text-[15px]">
           <a href={`tel:${contact.tel}`} className="flex min-h-11 items-center gap-3 hover:text-gold"><Icon name="phone" className="size-5 text-gold" />{contact.phone}</a>
@@ -204,10 +200,10 @@ export function Sidebar({ title, links, current, extra }: { title: string; links
   )
 }
 
-export function ArticlePage(props: { kind?: HeroKind; article: Article; eyebrow: string; image: string; crumbs: Crumb[]; sideTitle: string; links: NavLink[]; current: string; extra?: { title: string; items: string[] }; meta?: { label: string; value: string }[] }) {
+export function ArticlePage(props: { kind?: HeroKind; article: Article; image: string; crumbs: Crumb[]; sideTitle: string; links: NavLink[]; current: string; extra?: { title: string; items: string[] }; meta?: { label: string; value: string }[] }) {
   return (
     <>
-      <PageHero kind={props.kind} eyebrow={props.eyebrow} title={props.article.title} lede={firstSentence(props.article)} image={props.image} crumbs={props.crumbs} meta={props.meta} />
+      <PageHero kind={props.kind} title={props.article.title} lede={firstSentence(props.article)} image={props.image} crumbs={props.crumbs} meta={props.meta} />
       <section className="wrap grid gap-14 py-20 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-20 lg:py-28">
         <ArticleBody article={props.article} />
         <Sidebar title={props.sideTitle} links={props.links} current={props.current} extra={props.extra} />

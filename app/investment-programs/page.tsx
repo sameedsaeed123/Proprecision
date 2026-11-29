@@ -10,7 +10,6 @@ export default function InvestmentPage() {
     <ArticlePage
       kind="split"
       article={articles['investment-programs']}
-      eyebrow="Residency & citizenship by investment"
       image={media.meeting}
       crumbs={[{ label: 'Home', href: '/' }, { label: 'Programs' }, { label: 'Investment Programs' }]}
       sideTitle="Programs"

@@ -40,7 +40,17 @@ html {
   scroll-padding-top: 7rem;
 }
 
+html {
+  scrollbar-color: var(--color-gold) var(--color-sand);
+  accent-color: var(--color-gold);
+}
+
+input, textarea { caret-color: var(--color-gold-deep); }
+
+a { text-underline-offset: 0.2em; }
+
 body {
+  font-variant-numeric: lining-nums;
   background: var(--color-ivory);
   color: var(--color-navy);
   font-family: var(--font-sans);
@@ -76,11 +86,6 @@ body {
     text-transform: uppercase;
     color: var(--color-gold-deep);
   }
-  .eyebrow-pill {
-    padding: 0.4rem 0.75rem;
-    border-radius: 0.4rem;
-    border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
-  }
   .btn {
     display: inline-flex;
     align-items: center;
@@ -115,6 +120,13 @@ body {
   .link-line:hover { background-size: 100% 1px; }
   .zoom img { transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); }
   .zoom:hover img { transform: scale(1.03); }
+  .contours {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-radial-gradient(circle at var(--cx, 100%) var(--cy, 0%), transparent 0 26px, var(--cl, rgb(200 164 78 / 0.16)) 26px 27px);
+    mask-image: radial-gradient(circle at var(--cx, 100%) var(--cy, 0%), #000 0, transparent var(--cr, 65%));
+  }
   .lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }
   .lift:hover { transform: translateY(-2px); box-shadow: 0 24px 48px -28px rgb(10 15 28 / 0.45); }
   .article > * + * { margin-top: 1.25rem; }

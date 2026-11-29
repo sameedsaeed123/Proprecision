@@ -5,32 +5,36 @@ import { Icon } from '@/components/Icon'
 import { CtaBand, Faq } from '@/components/Sections'
 import { Panel, StickySplit } from '@/components/StickySplit'
 import { Testimonials } from '@/components/Testimonials'
-import { canadaPathways, canadaPrograms, media, news, programs, reasons, sectors, stats, tools, visas } from '@/lib/site'
+import { canadaPathways, canadaPrograms, media, news, programs, reasons, sectors, tools, visas } from '@/lib/site'
 
 const paths = [
-  { tag: 'Visa & Immigration', title: 'Move abroad, together', text: 'Green Cards, PR and family routes for the US, UK, Canada, Australia, New Zealand and Europe.', image: media.families, href: '/visa-and-immigration-services/canada' },
-  { tag: 'Recruitment', title: 'Hire skilled people', text: 'Domestic and overseas manpower for engineering, construction, oil and gas, hospitality and health care.', image: media.businesses, href: '/domestic-and-overseas-recruitment/engineering-works' },
-  { tag: 'Careers', title: 'Find work overseas', text: 'Live domestic and international job offers with salary, benefits and visa processing time.', image: media.professionals, href: '/international-jobs' },
+  { title: 'Move abroad, together', text: 'Green Cards, PR and family routes for the US, UK, Canada, Australia, New Zealand and Europe.', image: media.families, href: '/visa-and-immigration-services/canada', cta: 'Explore visa routes' },
+  { title: 'Hire skilled people', text: 'Domestic and overseas manpower for engineering, construction, oil and gas, hospitality and health care.', image: media.businesses, href: '/domestic-and-overseas-recruitment/engineering-works', cta: 'Hire with us' },
+  { title: 'Find work overseas', text: 'Live domestic and international job offers with salary, benefits and visa processing time.', image: media.professionals, href: '/international-jobs', cta: 'Browse open jobs' },
 ]
+
+const h2 = 'display text-[clamp(2.6rem,5vw,4.25rem)] [text-wrap:balance]'
 
 export default function Home() {
   return (
     <>
       <section className="px-2 pt-2 sm:px-4 sm:pt-4">
-        <div className="relative isolate flex min-h-[calc(100svh-8.5rem)] items-center overflow-hidden rounded-[14px] bg-navy lg:min-h-[44rem]">
+        <div className="relative isolate flex min-h-[calc(100svh-12.5rem)] items-end overflow-hidden rounded-[14px] bg-navy sm:min-h-[calc(100svh-8.5rem)] sm:items-center lg:min-h-[44rem]">
           <HeroVideo src={media.heroVideo} mobileSrc={media.heroVideoMobile} poster={media.heroPoster} fallback={media.airport} />
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgb(10_15_28/0.25),rgb(10_15_28/0.7))]" />
-          <div className="wrap relative py-24 text-center">
-            <p className="eyebrow eyebrow-pill animate-rise bg-navy/30 text-gold backdrop-blur">Start your journey · Dubai since 1998</p>
-            <h1 className="display animate-rise mx-auto mt-7 max-w-5xl text-[clamp(3.2rem,9vw,7.875rem)] text-white [animation-delay:120ms]">
-              Immigration and study abroad, <em className="text-gold">from Dubai</em>
+          <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/50 to-navy/5 sm:bg-none sm:bg-[radial-gradient(ellipse_at_center,rgb(10_15_28/0.25),rgb(10_15_28/0.7))]" />
+          <div className="wrap relative pb-9 pt-28 sm:py-24 sm:text-center">
+            <h1 className="display animate-rise max-w-5xl text-[clamp(3.4rem,14vw,6rem)] leading-[0.92] text-white [text-wrap:balance] sm:mx-auto">
+              Immigration & study abroad, <em className="text-gold">from Dubai</em>
             </h1>
-            <p className="animate-rise mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-white/90 [animation-delay:240ms]">
+            <p className="animate-rise mt-5 text-[17px] leading-snug text-white/85 [animation-delay:150ms] sm:hidden">
+              Visas, PR and study for 6 destinations, since 1998.
+            </p>
+            <p className="animate-rise mx-auto mt-7 hidden max-w-2xl text-lg leading-relaxed text-white/90 [animation-delay:150ms] sm:block">
               Founded by immigration lawyers in 1998, we guide students, professionals and families to Canada, Australia, the UK, the US, New Zealand and Europe.
             </p>
-            <div className="animate-rise mt-10 flex flex-col justify-center gap-3 [animation-delay:360ms] sm:flex-row">
-              <Link href="/contact" className="btn btn-gold">Book a free consultation<Icon name="arrow" className="size-5" /></Link>
-              <Link href="#destinations" className="btn btn-light">Explore destinations</Link>
+            <div className="animate-rise mt-8 flex flex-col justify-center gap-3 [animation-delay:300ms] sm:mt-10 sm:flex-row">
+              <Link href="/contact" className="btn btn-gold min-h-14 w-full text-base sm:w-auto">Book a free consultation<Icon name="arrow" className="size-5" /></Link>
+              <Link href="#destinations" className="btn btn-light hidden sm:inline-flex">Explore destinations</Link>
             </div>
           </div>
         </div>
@@ -44,10 +48,9 @@ export default function Home() {
               <Image src={p.image} alt="" fill sizes="(min-width: 768px) 33vw, 100vw" className="-z-10 object-cover" />
               <div className="absolute inset-0 -z-10 bg-gradient-to-t from-navy/90 via-navy/20 to-transparent" />
               <div className="p-7 lg:p-9">
-                <p className="eyebrow text-gold">{p.tag}</p>
-                <h3 className="display mt-3 text-[clamp(2.2rem,3.4vw,3rem)] text-white">{p.title}</h3>
+                <h3 className="display text-[clamp(2.2rem,3.4vw,3rem)] text-white">{p.title}</h3>
                 <p className="mt-3 max-w-sm text-[15px] leading-relaxed text-white/85">{p.text}</p>
-                <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gold">Learn more<Icon name="arrow" className="size-4 transition-transform group-hover:translate-x-1" /></span>
+                <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gold">{p.cta}<Icon name="arrow" className="size-4 transition-transform group-hover:translate-x-1" /></span>
               </div>
             </Link>
           ))}
@@ -69,36 +72,35 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-24 text-center lg:py-36">
-        <div className="wrap">
-          <p className="display text-[clamp(6rem,20vw,16rem)] leading-[0.85] text-navy">25<span className="text-gold">+</span></p>
-          <h2 className="display mt-4 text-[clamp(2.4rem,4.6vw,4.25rem)]">years of journeys from Dubai</h2>
-          <div className="mx-auto mt-8 grid max-w-3xl gap-4 text-lg leading-relaxed text-muted">
-            <p>ProPrecision Consultancy is an immigration and overseas education firm established by a group of immigration lawyers in 1998. We have been providing hassle-free immigration services to countries like Canada and Australia from Dubai.</p>
-            <p>We also deliver quality overseas education services for Canada, Australia, the UK, Germany, New Zealand and the USA, serving students and working professionals alike.</p>
+      <section className="py-24 lg:py-36">
+        <div className="wrap grid gap-10 lg:grid-cols-[1.25fr_1fr] lg:items-end lg:gap-20">
+          <h2 className="display text-[clamp(2.8rem,5.6vw,5rem)] leading-[1] [text-wrap:balance]">
+            Founded by immigration lawyers in <span className="text-gold-deep">1998</span>. Still guiding families from Dubai.
+          </h2>
+          <div className="grid gap-5 text-lg leading-relaxed text-muted">
+            <p>ProPrecision Consultancy is an immigration and overseas education firm. For over 25 years we have provided hassle-free immigration services to countries like Canada and Australia.</p>
+            <p>We also deliver overseas education services for Canada, Australia, the UK, Germany, New Zealand and the USA, for students and working professionals alike.</p>
+            <Link href="/contact" className="btn btn-gold mt-3 justify-self-start">Talk to an advisor<Icon name="arrow" className="size-5" /></Link>
           </div>
-          <Link href="/contact" className="btn btn-gold mt-10">Talk to an advisor<Icon name="arrow" className="size-5" /></Link>
         </div>
       </section>
 
-      <StickySplit image={media.meeting} alt="Two people discussing plans at a small round desk">
+      <StickySplit image={media.meeting} alt="Two women talking over coffee at a table">
         <Panel>
-            <p className="eyebrow eyebrow-pill self-start">Canada PR</p>
-            <h2 className="display mt-6 text-[clamp(2.8rem,5vw,4.25rem)]">Canada PR through nomination</h2>
-            <p className="mt-6 text-lg leading-relaxed text-muted">Unlock your pathway to Canadian Permanent Residency through Provincial Nominee Programs (PNPs). Our experienced immigration consultants offer reliable, step-by-step guidance to help you reach your immigration goals with confidence.</p>
-            <ul className="mt-8 grid gap-3 sm:grid-cols-2">
-              {canadaPrograms.map(p => (
-                <li key={p} className="flex items-center gap-3 rounded-xl bg-ivory px-4 py-4 text-[15px] font-medium">
-                  <span className="grid size-8 shrink-0 place-items-center rounded-full bg-gold-soft text-gold-deep"><Icon name="check" className="size-4" /></span>
-                  {p}
-                </li>
-              ))}
-            </ul>
-            <Link href="/visa-and-immigration-services/canada" className="btn btn-gold mt-10 self-start">Explore Canada PR<Icon name="arrow" className="size-5" /></Link>
+          <h2 className={h2}>Canada PR through nomination</h2>
+          <p className="mt-6 text-lg leading-relaxed text-muted">Unlock your pathway to Canadian Permanent Residency through Provincial Nominee Programs (PNPs). Our experienced immigration consultants offer reliable, step-by-step guidance to help you reach your immigration goals with confidence.</p>
+          <ul className="mt-8 grid gap-3 sm:grid-cols-2">
+            {canadaPrograms.map(p => (
+              <li key={p} className="flex items-center gap-3 rounded-xl bg-ivory px-4 py-4 text-[15px] font-medium">
+                <span className="grid size-8 shrink-0 place-items-center rounded-full bg-gold-soft text-gold-deep"><Icon name="check" className="size-4" /></span>
+                {p}
+              </li>
+            ))}
+          </ul>
+          <Link href="/visa-and-immigration-services/canada" className="btn btn-gold mt-10 self-start">Explore Canada PR<Icon name="arrow" className="size-5" /></Link>
         </Panel>
         <Panel>
-          <p className="eyebrow eyebrow-pill self-start">Investment & federal routes</p>
-          <h2 className="display mt-6 text-[clamp(2.8rem,5vw,4.25rem)]">Canada immigration pathways</h2>
+          <h2 className={h2}>Canada immigration pathways</h2>
           <p className="mt-6 text-lg leading-relaxed text-muted">Every route to Canada has its own rules. We match your profile to the program that fits, then prepare and file every step with you.</p>
           <ul className="mt-8 grid gap-x-8 sm:grid-cols-2">
             {canadaPathways.map(p => (
@@ -112,74 +114,71 @@ export default function Home() {
       </StickySplit>
 
       <section className="py-24 lg:py-32">
-        <div className="wrap">
-          <div className="grid gap-6 lg:grid-cols-2 lg:items-end">
-            <div>
-              <p className="eyebrow eyebrow-pill">Our process</p>
-              <h2 className="display mt-6 text-[clamp(2.8rem,5vw,4.25rem)]">Why people choose ProPrecision</h2>
-            </div>
-            <p className="text-lg leading-relaxed text-muted lg:justify-self-end lg:max-w-md">Our process ensures a smooth immigration journey. From consultation to completion, we give clear guidance and keep you informed, so the experience is efficient and stress-free.</p>
+        <div className="wrap grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
+          <div className="lg:sticky lg:top-32 lg:self-start">
+            <h2 className={h2}>Why people choose ProPrecision</h2>
+            <p className="mt-6 max-w-md text-lg leading-relaxed text-muted">Our process ensures a smooth immigration journey. From consultation to completion, we give clear guidance and keep you informed, so the experience is efficient and stress-free.</p>
           </div>
-          <ol className="mt-16 grid gap-px overflow-hidden rounded-2xl bg-navy/10 sm:grid-cols-2 lg:grid-cols-4">
-            {reasons.map((r, i) => (
-              <li key={r.title} className="group bg-ivory p-8 transition-colors hover:bg-white">
-                <span className="font-serif text-6xl text-gold transition-transform duration-300 group-hover:-translate-y-1 inline-block">0{i + 1}</span>
-                <h3 className="mt-8 text-xl font-semibold">{r.title}</h3>
-                <p className="mt-3 leading-relaxed text-muted">{r.text}</p>
-              </li>
+          <dl className="border-t border-navy/15">
+            {reasons.map(r => (
+              <div key={r.title} className="grid gap-3 border-b border-navy/15 py-8 sm:grid-cols-[13rem_1fr] sm:gap-10">
+                <dt className="font-serif text-3xl leading-tight">{r.title}</dt>
+                <dd className="leading-relaxed text-muted">{r.text}</dd>
+              </div>
             ))}
-          </ol>
+          </dl>
         </div>
       </section>
 
       <section className="relative isolate overflow-hidden bg-navy py-24 lg:py-32">
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[repeating-radial-gradient(circle_at_85%_10%,transparent_0_34px,rgb(200_164_78/0.09)_34px_35px)]" />
+        <div aria-hidden="true" className="contours -z-10 [--cx:100%] [--cy:0%] [--cr:70%]" />
+        <div aria-hidden="true" className="contours -z-10 [--cx:0%] [--cy:100%] [--cr:40%] [--cl:rgb(200_164_78/0.1)]" />
         <div className="wrap">
-          <p className="eyebrow eyebrow-pill text-gold">Client testimonials</p>
-          <h2 className="mt-5 max-w-xl text-lg text-white/70">What customers say about ProPrecision Consultancy. Our qualified and dependable consultants help you get the most out of your immigration.</h2>
+          <div className="flex flex-col gap-4 border-b border-white/10 pb-10 lg:flex-row lg:items-end lg:justify-between">
+            <h2 className={`${h2} text-white`}>What our clients say</h2>
+            <p className="max-w-md text-white/65">Our qualified and dependable consultants help you get the most out of your immigration.</p>
+          </div>
           <div className="mt-14"><Testimonials /></div>
         </div>
       </section>
 
-      <StickySplit image={media.family} alt="A family walking happily near a beach" side="right" tone="bg-ivory">
+      <StickySplit image={media.family} alt="A family walking along the beach at sunset" side="right" tone="bg-ivory">
         <Panel>
-            <p className="eyebrow eyebrow-pill self-start">Exclusive tools</p>
-            <h2 className="display mt-6 text-[clamp(2.8rem,5vw,4.25rem)]">Immigration tools, guided by experts</h2>
-            <p className="mt-6 text-lg leading-relaxed text-muted">We give you skilled staff to help you get the most out of your immigration. Our qualified and dependable consultants run each tool with you.</p>
-            <ul className="mt-10 grid gap-4">
-              {tools.map(t => (
-                <li key={t.title}>
-                  <Link href="/contact" className="lift group flex gap-5 rounded-2xl bg-white p-6 ring-1 ring-navy/8">
-                    <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-navy text-gold"><Icon name={t.icon} className="size-6" /></span>
-                    <span>
-                      <span className="flex items-center gap-2 text-lg font-semibold">{t.title}<Icon name="arrow" className="size-4 text-gold-deep transition-transform group-hover:translate-x-1" /></span>
-                      <span className="mt-1 block leading-relaxed text-muted">{t.text}</span>
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
+          <h2 className={h2}>Immigration tools, guided by experts</h2>
+          <p className="mt-6 text-lg leading-relaxed text-muted">We give you skilled staff to help you get the most out of your immigration. Our qualified and dependable consultants run each tool with you.</p>
+          <ul className="mt-10 border-t border-navy/12">
+            {tools.map(t => (
+              <li key={t.title}>
+                <Link href="/contact" className="group flex gap-5 border-b border-navy/12 py-6 transition-colors hover:bg-white/60 sm:px-3">
+                  <Icon name={t.icon} className="mt-1 size-6 shrink-0 text-gold-deep" />
+                  <span>
+                    <span className="flex items-center gap-2 font-serif text-2xl leading-tight">{t.title}<Icon name="arrow" className="size-4 text-gold-deep transition-transform group-hover:translate-x-1" /></span>
+                    <span className="mt-2 block leading-relaxed text-muted">{t.text}</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </Panel>
         <Panel>
-            <p className="eyebrow eyebrow-pill self-start">Our services</p>
-            <h2 className="display mt-6 text-[clamp(2.8rem,5vw,4.25rem)]">Visa, recruitment and training services</h2>
-            <div className="mt-12 grid gap-10 sm:grid-cols-3">
-              {[{ t: 'Visa & Immigration', l: visas }, { t: 'Recruitment', l: sectors }, { t: 'Programs', l: programs }].map(col => (
-                <div key={col.t}>
-                  <p className="eyebrow">{col.t}</p>
-                  <ul className="mt-4 grid">
-                    {col.l.map(l => (
-                      <li key={l.href}>
-                        <Link href={l.href} className="group flex min-h-11 items-center gap-2 border-b border-navy/8 text-[15px] hover:text-gold-deep">
-                          <Icon name="arrow" className="size-4 text-gold transition-transform group-hover:translate-x-1" />{l.label}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-            <Link href="/contact" className="btn btn-gold mt-12 self-start">Get a free assessment<Icon name="arrow" className="size-5" /></Link>
+          <h2 className={h2}>Visa, recruitment and training services</h2>
+          <div className="mt-12 grid gap-10 sm:grid-cols-3">
+            {[{ t: 'Visa & Immigration', l: visas }, { t: 'Recruitment', l: sectors }, { t: 'Programs', l: programs }].map(col => (
+              <div key={col.t}>
+                <h3 className="text-sm font-semibold text-gold-deep">{col.t}</h3>
+                <ul className="mt-3 grid">
+                  {col.l.map(l => (
+                    <li key={l.href}>
+                      <Link href={l.href} className="group flex min-h-11 items-center gap-2 border-b border-navy/8 text-[15px] hover:text-gold-deep">
+                        <Icon name="arrow" className="size-4 text-gold transition-transform group-hover:translate-x-1" />{l.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <Link href="/contact" className="btn btn-gold mt-12 self-start">Get a free assessment<Icon name="arrow" className="size-5" /></Link>
         </Panel>
       </StickySplit>
 
@@ -190,11 +189,8 @@ export default function Home() {
       <section className="bg-sand py-24 lg:py-32">
         <div className="wrap">
           <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
-            <div>
-              <p className="eyebrow eyebrow-pill">Latest posts</p>
-              <h2 className="display mt-6 text-[clamp(2.8rem,5vw,4.25rem)]">World immigration news and updates</h2>
-            </div>
-            <Link href="/contact" className="btn btn-outline shrink-0">Ask about your case</Link>
+            <h2 className={h2}>World immigration news and updates</h2>
+            <Link href="/contact" className="btn btn-outline shrink-0 self-start sm:self-auto">Ask about your case</Link>
           </div>
           <ul className="mt-14 grid gap-4 md:grid-cols-3">
             {news.map(n => (
@@ -202,24 +198,13 @@ export default function Home() {
                 <Image src={n.image} alt="" fill sizes="(min-width: 768px) 33vw, 100vw" className="-z-10 object-cover" />
                 <div className="absolute inset-0 -z-10 bg-gradient-to-t from-navy/90 via-navy/25 to-transparent" />
                 <div className="p-7">
-                  <p className="eyebrow eyebrow-pill text-gold">{n.tag}</p>
-                  <h3 className="display mt-4 text-[2.1rem] leading-[1.02] text-white">{n.title}</h3>
+                  <h3 className="display text-[2.1rem] leading-[1.02] text-white">{n.title}</h3>
+                  <p className="mt-3 text-sm text-white/70">{n.tag}</p>
                 </div>
               </li>
             ))}
           </ul>
         </div>
-      </section>
-
-      <section className="bg-gold">
-        <ul className="wrap grid grid-cols-2 gap-y-12 py-16 lg:grid-cols-4 lg:py-20">
-          {stats.map(s => (
-            <li key={s.label} className="text-center">
-              <p className="display text-[clamp(3.5rem,7vw,6rem)] text-navy">{s.value}</p>
-              <p className="mt-3 text-xs font-semibold uppercase tracking-[0.14em] text-navy/75">{s.label}</p>
-            </li>
-          ))}
-        </ul>
       </section>
     </>
   )

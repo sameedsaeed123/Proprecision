@@ -22,7 +22,6 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
       kind="article"
       meta={[{ label: 'Service', value: 'Recruitment' }, { label: 'Sector', value: nav.label }, { label: 'Office', value: 'Al Garhoud, Dubai' }]}
       article={articles[slug]}
-      eyebrow="Domestic & overseas recruitment"
       image={nav.image!}
       crumbs={[{ label: 'Home', href: '/' }, { label: 'Recruitment' }, { label: nav.label }]}
       sideTitle="Recruitment"

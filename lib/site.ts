@@ -106,10 +106,3 @@ export const faqs = [
   { q: 'Do you recruit staff for employers?', a: 'Yes. Our domestic and overseas recruitment team supplies skilled manpower for engineering works, facility management, civil and construction, oil and gas, automobile, hospitality and health care.' },
   { q: 'How do I get started?', a: `Get a free assessment. Call ${'+971 04 576 0814'}, email info@proprecisionconsultancy.com or send us a message, and an advisor will guide you to the right program. Our office is open 09:00 am to 06:00 pm.` },
 ]
-
-export const stats = [
-  { value: '25+', label: 'Years of experience' },
-  { value: '1000s', label: 'Successful visas' },
-  { value: '6', label: 'Destinations' },
-  { value: '7', label: 'Recruitment sectors' },
-]

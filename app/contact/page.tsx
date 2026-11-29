@@ -16,11 +16,10 @@ const cards: { icon: IconName; label: string; value: string; href?: string }[] =
 export default function ContactPage() {
   return (
     <>
-      <PageHero eyebrow="Contact us" title="Plan your move with us" lede="For all your needs, feel free to reach out. Our expert team in Al Garhoud, Dubai is ready to help with personalized solutions." crumbs={[{ label: 'Home', href: '/' }, { label: 'Contact' }]} cta={{ label: 'Send a message', href: '#form' }} />
+      <PageHero title="Plan your move with us" lede="For all your needs, feel free to reach out. Our expert team in Al Garhoud, Dubai is ready to help with personalized solutions." crumbs={[{ label: 'Home', href: '/' }, { label: 'Contact' }]} cta={{ label: 'Send a message', href: '#form' }} />
       <section className="wrap grid gap-12 py-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] lg:gap-16 lg:py-24">
         <div>
-          <p className="eyebrow eyebrow-pill">Contact information</p>
-          <h2 className="display mt-6 text-[clamp(2.6rem,4.5vw,3.75rem)]">Talk to a visa expert in Dubai</h2>
+          <h2 className="display text-[clamp(2.6rem,4.5vw,3.75rem)]">Talk to a visa expert in Dubai</h2>
           <p className="mt-5 text-lg leading-relaxed text-muted">For all your needs, feel free to reach out to us. Our expert team is ready to help with personalized solutions.</p>
           <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
             {cards.map(c => {
