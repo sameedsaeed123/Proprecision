@@ -17,8 +17,8 @@ export function Footer() {
       <div aria-hidden="true" className="contours -z-10 [--cx:0%] [--cy:0%] [--cr:45%]" />
       <div className="wrap grid gap-12 border-b border-white/10 py-16 lg:grid-cols-[1.1fr_2fr] lg:gap-20">
         <div>
-          <Link href="/" className="inline-block rounded-xl bg-white px-4 py-3" aria-label="ProPrecision Consultancy Services, home">
-            <Image src="/logo.png" alt="ProPrecision Consultancy Services" width={500} height={216} className="h-11 w-auto" />
+          <Link href="/" className="inline-block" aria-label="Slingshot Consultancy, home">
+            <Image src="/logo-white.png" alt="Slingshot Consultancy" width={1127} height={256} className="h-16 w-auto" />
           </Link>
           <p className="mt-6 max-w-sm font-serif text-3xl leading-tight">Your global journey starts here. Trusted visa experts in Dubai.</p>
           <div className="mt-8">
@@ -52,11 +52,11 @@ export function Footer() {
 
       <div className="wrap overflow-hidden pt-10">
         <p aria-hidden="true" className="select-none whitespace-nowrap text-center font-serif text-[15.5vw] leading-[0.8] tracking-[-0.02em] text-transparent [-webkit-text-stroke:1px_rgb(200_164_78/0.55)] lg:text-[13.4rem]">
-          ProPrecision
+          Slingshot
         </p>
       </div>
       <div className="wrap flex flex-col gap-2 py-8 text-sm text-white/50 sm:flex-row sm:justify-between">
-        <p>Copyright © {new Date().getFullYear()} ProPrecision Consultancy Services. All rights reserved.</p>
+        <p>Copyright © {new Date().getFullYear()} Slingshot Consultancy. All rights reserved.</p>
         <p>Dubai, United Arab Emirates</p>
       </div>
     </footer>

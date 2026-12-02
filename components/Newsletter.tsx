@@ -15,7 +15,7 @@ export function Newsletter() {
       onSubmit={e => {
         e.preventDefault()
         if (!/^\S+@\S+\.\S+$/.test(email)) return setState('error')
-        window.location.href = `mailto:${contact.email}?subject=${encodeURIComponent('Newsletter subscription')}&body=${encodeURIComponent(`Please subscribe ${email} to the ProPrecision newsletter.`)}`
+        window.location.href = `mailto:${contact.email}?subject=${encodeURIComponent('Newsletter subscription')}&body=${encodeURIComponent(`Please subscribe ${email} to the Slingshot Consultancy newsletter.`)}`
         setState('sent')
       }}
     >

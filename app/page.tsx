@@ -78,7 +78,7 @@ export default function Home() {
             Founded by immigration lawyers in <span className="text-gold-deep">1998</span>. Still guiding families from Dubai.
           </h2>
           <div className="grid gap-5 text-lg leading-relaxed text-muted">
-            <p>ProPrecision Consultancy is an immigration and overseas education firm. For over 25 years we have provided hassle-free immigration services to countries like Canada and Australia.</p>
+            <p>Slingshot Consultancy is an immigration and overseas education firm. For over 25 years we have provided hassle-free immigration services to countries like Canada and Australia.</p>
             <p>We also deliver overseas education services for Canada, Australia, the UK, Germany, New Zealand and the USA, for students and working professionals alike.</p>
             <Link href="/contact" className="btn btn-gold mt-3 justify-self-start">Talk to an advisor<Icon name="arrow" className="size-5" /></Link>
           </div>
@@ -116,7 +116,7 @@ export default function Home() {
       <section className="py-24 lg:py-32">
         <div className="wrap grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
           <div className="lg:sticky lg:top-32 lg:self-start">
-            <h2 className={h2}>Why people choose ProPrecision</h2>
+            <h2 className={h2}>Why people choose Slingshot</h2>
             <p className="mt-6 max-w-md text-lg leading-relaxed text-muted">Our process ensures a smooth immigration journey. From consultation to completion, we give clear guidance and keep you informed, so the experience is efficient and stress-free.</p>
           </div>
           <dl className="border-t border-navy/15">

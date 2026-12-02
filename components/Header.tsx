@@ -78,8 +78,8 @@ export function Header() {
 
       <header ref={ref} className={`sticky top-0 z-50 bg-white/95 backdrop-blur transition-shadow duration-300 ${scrolled ? 'shadow-[0_10px_30px_-18px_rgb(10_15_28/0.35)]' : ''}`}>
         <div className="wrap flex h-20 items-center justify-between gap-6">
-          <Link href="/" className="shrink-0" aria-label="ProPrecision Consultancy Services, home">
-            <Image src="/logo.png" alt="ProPrecision Consultancy Services" width={500} height={216} priority className="h-12 w-auto" />
+          <Link href="/" className="shrink-0" aria-label="Slingshot Consultancy, home">
+            <Image src="/logo.png" alt="Slingshot Consultancy" width={1127} height={256} priority className="h-11 w-auto sm:h-14 lg:h-11 xl:h-14" />
           </Link>
 
           <nav aria-label="Main" className="hidden lg:block">
@@ -92,7 +92,7 @@ export function Header() {
                         type="button"
                         aria-expanded={open === group.label}
                         onClick={() => setOpen(open === group.label ? null : group.label)}
-                        className={`flex h-11 items-center gap-1 rounded-lg px-3.5 text-[15px] font-medium transition-colors hover:bg-ivory ${isActive(undefined, group.items) ? 'text-gold-deep' : ''}`}
+                        className={`flex h-11 items-center gap-1 whitespace-nowrap rounded-lg px-3.5 text-[15px] font-medium transition-colors hover:bg-ivory ${isActive(undefined, group.items) ? 'text-gold-deep' : ''}`}
                       >
                         {group.label}
                         <Icon name="chevron" className={`size-4 transition-transform duration-300 ${open === group.label ? 'rotate-180' : ''}`} />
@@ -111,7 +111,7 @@ export function Header() {
                       </div>
                     </>
                   ) : (
-                    <Link href={group.href!} className={`flex h-11 items-center rounded-lg px-3.5 text-[15px] font-medium transition-colors hover:bg-ivory ${isActive(group.href) ? 'text-gold-deep' : ''}`}>
+                    <Link href={group.href!} className={`flex h-11 items-center whitespace-nowrap rounded-lg px-3.5 text-[15px] font-medium transition-colors hover:bg-ivory ${isActive(group.href) ? 'text-gold-deep' : ''}`}>
                       {group.label}
                     </Link>
                   )}
@@ -120,14 +120,14 @@ export function Header() {
             </ul>
           </nav>
 
-          <div className="hidden items-center gap-5 lg:flex">
+          <div className="hidden items-center gap-5 xl:flex">
             <a href={`tel:${contact.tel}`} className="group flex items-center gap-3">
               <span className="grid size-11 place-items-center rounded-full bg-gold-soft text-gold-deep transition-colors group-hover:bg-gold group-hover:text-navy">
                 <Icon name="phone" className="size-5" />
               </span>
               <span className="leading-tight">
                 <span className="block text-xs text-muted">Call us now</span>
-                <span className="block text-[15px] font-semibold">{contact.phone}</span>
+                <span className="block whitespace-nowrap text-[15px] font-semibold">{contact.phone}</span>
               </span>
             </a>
             <Link href="/contact" className="btn btn-gold hidden xl:inline-flex">Free assessment</Link>
@@ -168,8 +168,8 @@ export function Header() {
         >
           <div aria-hidden="true" className="contours [--cr:80%]" />
           <div className="relative flex h-20 shrink-0 items-center justify-between border-b border-white/10 px-6">
-            <Link href="/" className="rounded-lg bg-white px-3 py-2" aria-label="ProPrecision Consultancy Services, home">
-              <Image src="/logo.png" alt="ProPrecision Consultancy Services" width={500} height={216} className="h-8 w-auto" />
+            <Link href="/" aria-label="Slingshot Consultancy, home">
+              <Image src="/logo-white.png" alt="Slingshot Consultancy" width={1127} height={256} className="h-11 w-auto" />
             </Link>
             <button ref={closeRef} type="button" onClick={() => setMobile(false)} aria-label="Close menu" className="grid size-12 place-items-center rounded-full bg-white/10 text-white ring-1 ring-white/15 transition hover:bg-gold hover:text-navy active:scale-95">
               <Icon name="x" className="size-6" />

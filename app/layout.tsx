@@ -11,10 +11,9 @@ const serif = Instrument_Serif({ weight: '400', subsets: ['latin'], variable: '-
 const sans = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' })
 
 export const metadata: Metadata = {
-  title: { default: 'ProPrecision Consultancy | Immigration and study abroad from Dubai', template: '%s | ProPrecision Consultancy' },
+  title: { default: 'Slingshot Consultancy | Immigration and study abroad from Dubai', template: '%s | Slingshot Consultancy' },
   description: 'Immigration, study abroad and overseas recruitment from Dubai since 1998. Visas for the US, UK, Canada, Australia, New Zealand and Europe.',
-  icons: { icon: '/logo.png' },
-  openGraph: { title: 'ProPrecision Consultancy', description: 'Immigration and study abroad plans from Dubai.', images: ['/logo.png'] },
+  openGraph: { title: 'Slingshot Consultancy', description: 'Immigration and study abroad plans from Dubai.', images: ['/logo.png'] },
 }
 
 export const viewport: Viewport = { themeColor: '#0a0f1c' }

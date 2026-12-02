@@ -4,7 +4,7 @@ import { Icon, type IconName } from '@/components/Icon'
 import { PageHero } from '@/components/Sections'
 import { contact } from '@/lib/site'
 
-export const metadata: Metadata = { title: 'Contact Us', description: 'Call, email or visit ProPrecision Consultancy in Al Garhoud, Dubai for a free immigration assessment.' }
+export const metadata: Metadata = { title: 'Contact Us', description: 'Call, email or visit Slingshot Consultancy in Al Garhoud, Dubai for a free immigration assessment.' }
 
 const cards: { icon: IconName; label: string; value: string; href?: string }[] = [
   { icon: 'phone', label: 'Call us', value: contact.phone, href: `tel:${contact.tel}` },
@@ -48,7 +48,7 @@ export default function ContactPage() {
       </section>
       <section className="px-2 pb-2 sm:px-4 sm:pb-4">
         <iframe
-          title="Map of ProPrecision Consultancy, Liberty Building, Al Garhoud, Dubai"
+          title="Map of Slingshot Consultancy, Liberty Building, Al Garhoud, Dubai"
           src="https://www.google.com/maps?q=Liberty+Building+Al+Garhoud+Dubai&output=embed"
           loading="lazy"
           className="h-[28rem] w-full rounded-[14px] border-0 grayscale-[35%]"

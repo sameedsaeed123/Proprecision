@@ -140,7 +140,7 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "Interested in learning more about US Visa & Immigration services? Connect with ProPrecision Consultancy today for expert guidance!"
+        "text": "Interested in learning more about US Visa & Immigration services? Connect with Slingshot Consultancy today for expert guidance!"
       }
     ]
   },
@@ -277,7 +277,7 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "Interested in learning more about UK Visa & Immigration services? Connect with ProPrecision Consultancy today for personalized guidance!"
+        "text": "Interested in learning more about UK Visa & Immigration services? Connect with Slingshot Consultancy today for personalized guidance!"
       }
     ]
   },
@@ -431,7 +431,7 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "Interested in learning more about Canada PR & Immigration services? Connect with ProPrecision Consultancy today for expert support!"
+        "text": "Interested in learning more about Canada PR & Immigration services? Connect with Slingshot Consultancy today for expert support!"
       }
     ]
   },
@@ -567,7 +567,7 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "Interested in learning more about Australia PR & Immigration services? Connect with ProPrecision Consultancy today for expert advice!"
+        "text": "Interested in learning more about Australia PR & Immigration services? Connect with Slingshot Consultancy today for expert advice!"
       }
     ]
   },
@@ -702,7 +702,7 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "Interested in learning more about New Zealand PR & Immigration services? Connect with ProPrecision Consultancy today for expert assistance!"
+        "text": "Interested in learning more about New Zealand PR & Immigration services? Connect with Slingshot Consultancy today for expert assistance!"
       }
     ]
   },
@@ -837,7 +837,7 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "Interested in learning more about Europe PR & Immigration services? Connect with ProPrecision Consultancy today for expert guidance!"
+        "text": "Interested in learning more about Europe PR & Immigration services? Connect with Slingshot Consultancy today for expert guidance!"
       }
     ]
   },
@@ -846,7 +846,7 @@ export const articles: ArticleMap = {
     "blocks": [
       {
         "type": "p",
-        "text": "At ProPrecision Consultancy, we specialize in connecting skilled professionals with the right opportunities, both within the country and across international markets. With a global network of employers and a dedicated recruitment team, we ensure candidates are matched with positions that align with their skills, career goals, and aspirations. Our recruitment services cater to industries such as healthcare, construction, IT, hospitality, manufacturing, and engineering, among others. Whether you are seeking local job placements or overseas career opportunities, we provide end-to-end support including job matching, documentation, visa assistance, and onboarding guidance."
+        "text": "At Slingshot Consultancy, we specialize in connecting skilled professionals with the right opportunities, both within the country and across international markets. With a global network of employers and a dedicated recruitment team, we ensure candidates are matched with positions that align with their skills, career goals, and aspirations. Our recruitment services cater to industries such as healthcare, construction, IT, hospitality, manufacturing, and engineering, among others. Whether you are seeking local job placements or overseas career opportunities, we provide end-to-end support including job matching, documentation, visa assistance, and onboarding guidance."
       },
       {
         "type": "h",
@@ -895,11 +895,11 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "With years of experience in both recruitment and engineering works, ProPrecision Consultancy stands as a trusted partner for individuals and businesses. Our dual expertise allows us to not only deploy skilled professionals worldwide but also undertake engineering projects with accuracy and reliability. By combining talent placement with technical services, we deliver comprehensive workforce and project solutions for our clients."
+        "text": "With years of experience in both recruitment and engineering works, Slingshot Consultancy stands as a trusted partner for individuals and businesses. Our dual expertise allows us to not only deploy skilled professionals worldwide but also undertake engineering projects with accuracy and reliability. By combining talent placement with technical services, we deliver comprehensive workforce and project solutions for our clients."
       },
       {
         "type": "p",
-        "text": "Looking for recruitment support or engineering solutions? Connect with ProPrecision Consultancy today for expert assistance!"
+        "text": "Looking for recruitment support or engineering solutions? Connect with Slingshot Consultancy today for expert assistance!"
       }
     ]
   },
@@ -908,7 +908,7 @@ export const articles: ArticleMap = {
     "blocks": [
       {
         "type": "p",
-        "text": "At ProPrecision Consultancy, we provide end-to-end facility management services designed to ensure smooth operations, safety, and efficiency for residential, commercial, and industrial properties. With a professional team and a commitment to excellence, we deliver solutions that help businesses focus on their core operations while we take care of their infrastructure and maintenance needs. Our services are tailored to international standards and cater to diverse industries such as corporate offices, hospitals, educational institutions, retail spaces, and manufacturing facilities."
+        "text": "At Slingshot Consultancy, we provide end-to-end facility management services designed to ensure smooth operations, safety, and efficiency for residential, commercial, and industrial properties. With a professional team and a commitment to excellence, we deliver solutions that help businesses focus on their core operations while we take care of their infrastructure and maintenance needs. Our services are tailored to international standards and cater to diverse industries such as corporate offices, hospitals, educational institutions, retail spaces, and manufacturing facilities."
       },
       {
         "type": "h",
@@ -954,7 +954,7 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "By outsourcing facility management to ProPrecision Consultancy, clients enjoy multiple benefits:"
+        "text": "By outsourcing facility management to Slingshot Consultancy, clients enjoy multiple benefits:"
       },
       {
         "type": "list",
@@ -972,11 +972,11 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "With a track record of delivering high-quality facility management solutions, ProPrecision Consultancy is a trusted partner for businesses and property owners. We combine expertise, innovation, and technology to provide seamless facility operations that add long-term value to your assets."
+        "text": "With a track record of delivering high-quality facility management solutions, Slingshot Consultancy is a trusted partner for businesses and property owners. We combine expertise, innovation, and technology to provide seamless facility operations that add long-term value to your assets."
       },
       {
         "type": "p",
-        "text": "Looking for reliable facility management solutions? Connect with ProPrecision Consultancy today to discuss your requirements!"
+        "text": "Looking for reliable facility management solutions? Connect with Slingshot Consultancy today to discuss your requirements!"
       }
     ]
   },
@@ -985,7 +985,7 @@ export const articles: ArticleMap = {
     "blocks": [
       {
         "type": "p",
-        "text": "At ProPrecision Consultancy, we deliver high-quality civil and construction services tailored to meet the needs of residential, commercial, and industrial projects. With a focus on safety, precision, and innovation, our team of engineers, architects, and skilled professionals ensures every project is executed to the highest standards. From small-scale developments to large infrastructure works, we provide end-to-end construction solutions that add value and long-term sustainability to your projects."
+        "text": "At Slingshot Consultancy, we deliver high-quality civil and construction services tailored to meet the needs of residential, commercial, and industrial projects. With a focus on safety, precision, and innovation, our team of engineers, architects, and skilled professionals ensures every project is executed to the highest standards. From small-scale developments to large infrastructure works, we provide end-to-end construction solutions that add value and long-term sustainability to your projects."
       },
       {
         "type": "h",
@@ -1030,7 +1030,7 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "By partnering with ProPrecision Consultancy for your civil and construction projects, you gain:"
+        "text": "By partnering with Slingshot Consultancy for your civil and construction projects, you gain:"
       },
       {
         "type": "list",
@@ -1048,11 +1048,11 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "From concept to completion, ProPrecision Consultancy is committed to delivering excellence in every civil and construction project. We blend advanced engineering practices with innovative techniques to ensure durable, safe, and aesthetically pleasing results."
+        "text": "From concept to completion, Slingshot Consultancy is committed to delivering excellence in every civil and construction project. We blend advanced engineering practices with innovative techniques to ensure durable, safe, and aesthetically pleasing results."
       },
       {
         "type": "p",
-        "text": "Looking for professional civil and construction services? Connect with ProPrecision Consultancy today to discuss your project requirements!"
+        "text": "Looking for professional civil and construction services? Connect with Slingshot Consultancy today to discuss your project requirements!"
       }
     ]
   },
@@ -1061,7 +1061,7 @@ export const articles: ArticleMap = {
     "blocks": [
       {
         "type": "p",
-        "text": "At ProPrecision Consultancy, we provide specialized services for the oil and gas industry, supporting upstream, midstream, and downstream operations. With expertise in engineering, manpower supply, and project management, we cater to both domestic and international clients. Our commitment to safety, precision, and efficiency ensures that every project is delivered to the highest industry standards. Whether it is exploration, production, refining, or distribution, we offer tailored solutions to meet the evolving needs of the energy sector."
+        "text": "At Slingshot Consultancy, we provide specialized services for the oil and gas industry, supporting upstream, midstream, and downstream operations. With expertise in engineering, manpower supply, and project management, we cater to both domestic and international clients. Our commitment to safety, precision, and efficiency ensures that every project is delivered to the highest industry standards. Whether it is exploration, production, refining, or distribution, we offer tailored solutions to meet the evolving needs of the energy sector."
       },
       {
         "type": "h",
@@ -1106,7 +1106,7 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "By partnering with ProPrecision Consultancy for your oil and gas projects, you gain:"
+        "text": "By partnering with Slingshot Consultancy for your oil and gas projects, you gain:"
       },
       {
         "type": "list",
@@ -1124,11 +1124,11 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "With years of experience in recruitment, engineering, and industrial services, ProPrecision Consultancy is a trusted partner for the oil and gas sector. Our integrated approach ensures reliable manpower supply, high-quality engineering solutions, and seamless project execution for clients worldwide."
+        "text": "With years of experience in recruitment, engineering, and industrial services, Slingshot Consultancy is a trusted partner for the oil and gas sector. Our integrated approach ensures reliable manpower supply, high-quality engineering solutions, and seamless project execution for clients worldwide."
       },
       {
         "type": "p",
-        "text": "Looking for reliable Oil & Gas solutions? Connect with ProPrecision Consultancy today to explore how we can support your projects!"
+        "text": "Looking for reliable Oil & Gas solutions? Connect with Slingshot Consultancy today to explore how we can support your projects!"
       }
     ]
   },
@@ -1137,7 +1137,7 @@ export const articles: ArticleMap = {
     "blocks": [
       {
         "type": "p",
-        "text": "At ProPrecision Consultancy, we provide specialized automobile services tailored to meet the needs of individuals, businesses, and industries. With a focus on quality, efficiency, and innovation, we support clients in areas ranging from vehicle maintenance and repair to manpower supply and fleet management. Whether for personal vehicles, commercial fleets, or industrial equipment, our services ensure reliability, safety, and performance at every level."
+        "text": "At Slingshot Consultancy, we provide specialized automobile services tailored to meet the needs of individuals, businesses, and industries. With a focus on quality, efficiency, and innovation, we support clients in areas ranging from vehicle maintenance and repair to manpower supply and fleet management. Whether for personal vehicles, commercial fleets, or industrial equipment, our services ensure reliability, safety, and performance at every level."
       },
       {
         "type": "h",
@@ -1182,7 +1182,7 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "By choosing ProPrecision Consultancy for your automobile requirements, you gain:"
+        "text": "By choosing Slingshot Consultancy for your automobile requirements, you gain:"
       },
       {
         "type": "list",
@@ -1200,11 +1200,11 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "ProPrecision Consultancy is your trusted partner for all automobile service needs. From individual vehicle servicing to large-scale fleet management and manpower supply for the automotive industry, we provide comprehensive solutions that combine expertise, innovation, and reliability."
+        "text": "Slingshot Consultancy is your trusted partner for all automobile service needs. From individual vehicle servicing to large-scale fleet management and manpower supply for the automotive industry, we provide comprehensive solutions that combine expertise, innovation, and reliability."
       },
       {
         "type": "p",
-        "text": "Looking for dependable automobile services? Connect with ProPrecision Consultancy today to explore how we can support your automotive requirements!"
+        "text": "Looking for dependable automobile services? Connect with Slingshot Consultancy today to explore how we can support your automotive requirements!"
       }
     ]
   },
@@ -1213,7 +1213,7 @@ export const articles: ArticleMap = {
     "blocks": [
       {
         "type": "p",
-        "text": "At ProPrecision Consultancy, we provide comprehensive hospitality services designed to support hotels, resorts, restaurants, and the wider tourism sector. With a focus on quality, guest satisfaction, and operational efficiency, we help our clients deliver memorable experiences to their customers. Our expertise ranges from manpower recruitment and training to facility operations and management solutions, ensuring that every aspect of hospitality services is handled with professionalism and care."
+        "text": "At Slingshot Consultancy, we provide comprehensive hospitality services designed to support hotels, resorts, restaurants, and the wider tourism sector. With a focus on quality, guest satisfaction, and operational efficiency, we help our clients deliver memorable experiences to their customers. Our expertise ranges from manpower recruitment and training to facility operations and management solutions, ensuring that every aspect of hospitality services is handled with professionalism and care."
       },
       {
         "type": "h",
@@ -1257,7 +1257,7 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "By partnering with ProPrecision Consultancy for hospitality services, you gain access to:"
+        "text": "By partnering with Slingshot Consultancy for hospitality services, you gain access to:"
       },
       {
         "type": "list",
@@ -1275,11 +1275,11 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "With years of experience in staffing, training, and operations, ProPrecision Consultancy is a trusted partner for the hospitality industry. We deliver integrated solutions that enhance service quality, streamline operations, and create exceptional guest experiences for businesses in the hospitality sector."
+        "text": "With years of experience in staffing, training, and operations, Slingshot Consultancy is a trusted partner for the hospitality industry. We deliver integrated solutions that enhance service quality, streamline operations, and create exceptional guest experiences for businesses in the hospitality sector."
       },
       {
         "type": "p",
-        "text": "Looking for reliable hospitality services? Connect with ProPrecision Consultancy today and let us help you build world-class hospitality solutions!"
+        "text": "Looking for reliable hospitality services? Connect with Slingshot Consultancy today and let us help you build world-class hospitality solutions!"
       }
     ]
   },
@@ -1288,7 +1288,7 @@ export const articles: ArticleMap = {
     "blocks": [
       {
         "type": "p",
-        "text": "At ProPrecision Consultancy, we provide end-to-end healthcare services and workforce solutions to meet the growing demand in hospitals, clinics, nursing homes, and specialized medical facilities. With an emphasis on quality care, patient safety, and professional expertise, we connect healthcare institutions with highly qualified doctors, nurses, paramedics, and support staff. Our healthcare services extend across domestic and international markets, ensuring reliable and efficient staffing and management solutions for the medical industry."
+        "text": "At Slingshot Consultancy, we provide end-to-end healthcare services and workforce solutions to meet the growing demand in hospitals, clinics, nursing homes, and specialized medical facilities. With an emphasis on quality care, patient safety, and professional expertise, we connect healthcare institutions with highly qualified doctors, nurses, paramedics, and support staff. Our healthcare services extend across domestic and international markets, ensuring reliable and efficient staffing and management solutions for the medical industry."
       },
       {
         "type": "h",
@@ -1332,7 +1332,7 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "By partnering with ProPrecision Consultancy for healthcare services, you benefit from:"
+        "text": "By partnering with Slingshot Consultancy for healthcare services, you benefit from:"
       },
       {
         "type": "list",
@@ -1350,11 +1350,11 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "With extensive experience in healthcare recruitment and facility support, ProPrecision Consultancy is a trusted partner for medical institutions worldwide. We provide tailored healthcare solutions that ensure efficient staffing, smooth operations, and the highest level of patient care."
+        "text": "With extensive experience in healthcare recruitment and facility support, Slingshot Consultancy is a trusted partner for medical institutions worldwide. We provide tailored healthcare solutions that ensure efficient staffing, smooth operations, and the highest level of patient care."
       },
       {
         "type": "p",
-        "text": "Looking for professional healthcare services and staffing solutions? Connect with ProPrecision Consultancy today to discuss your requirements!"
+        "text": "Looking for professional healthcare services and staffing solutions? Connect with Slingshot Consultancy today to discuss your requirements!"
       }
     ]
   },
@@ -1363,7 +1363,7 @@ export const articles: ArticleMap = {
     "blocks": [
       {
         "type": "p",
-        "text": "At ProPrecision Consultancy, we provide tailored investment programs that open pathways to global opportunities. Through residency and citizenship by investment schemes, as well as international business investment programs, we help individuals and families secure long-term benefits such as permanent residency, second citizenship, and expanded business growth. Our expert team guides you through every step of the process, ensuring that your investment is secure, compliant, and aligned with your personal or business goals."
+        "text": "At Slingshot Consultancy, we provide tailored investment programs that open pathways to global opportunities. Through residency and citizenship by investment schemes, as well as international business investment programs, we help individuals and families secure long-term benefits such as permanent residency, second citizenship, and expanded business growth. Our expert team guides you through every step of the process, ensuring that your investment is secure, compliant, and aligned with your personal or business goals."
       },
       {
         "type": "h",
@@ -1407,7 +1407,7 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "By choosing ProPrecision Consultancy for your investment journey, you gain access to multiple advantages:"
+        "text": "By choosing Slingshot Consultancy for your investment journey, you gain access to multiple advantages:"
       },
       {
         "type": "list",
@@ -1425,11 +1425,11 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "With years of expertise in immigration and international business consulting, ProPrecision Consultancy is a trusted partner for global investment programs. We provide professional guidance, transparency, and ongoing support to help you secure a better future through strategic investments."
+        "text": "With years of expertise in immigration and international business consulting, Slingshot Consultancy is a trusted partner for global investment programs. We provide professional guidance, transparency, and ongoing support to help you secure a better future through strategic investments."
       },
       {
         "type": "p",
-        "text": "Looking to expand your opportunities through investment programs? Connect with ProPrecision Consultancy today and discover the right pathway for you!"
+        "text": "Looking to expand your opportunities through investment programs? Connect with Slingshot Consultancy today and discover the right pathway for you!"
       }
     ]
   },
@@ -1438,7 +1438,7 @@ export const articles: ArticleMap = {
     "blocks": [
       {
         "type": "p",
-        "text": "At ProPrecision Consultancy, we provide specialized English Training Programs designed to help students, professionals, and job seekers improve their language skills for academic, professional, and migration purposes. With globally recognized training methods, we prepare candidates for international exams and real-life communication, enabling them to achieve success in their careers and overseas opportunities. Our programs are structured to suit learners of all levels, from beginners to advanced English speakers."
+        "text": "At Slingshot Consultancy, we provide specialized English Training Programs designed to help students, professionals, and job seekers improve their language skills for academic, professional, and migration purposes. With globally recognized training methods, we prepare candidates for international exams and real-life communication, enabling them to achieve success in their careers and overseas opportunities. Our programs are structured to suit learners of all levels, from beginners to advanced English speakers."
       },
       {
         "type": "h",
@@ -1482,7 +1482,7 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "By enrolling in ProPrecision Consultancy’s English Training Programs, learners gain:"
+        "text": "By enrolling in Slingshot Consultancy’s English Training Programs, learners gain:"
       },
       {
         "type": "list",
@@ -1500,11 +1500,11 @@ export const articles: ArticleMap = {
       },
       {
         "type": "p",
-        "text": "With a team of certified trainers and internationally recognized teaching methodologies, ProPrecision Consultancy is a trusted partner for English language training. We help individuals achieve their academic, professional, and migration goals through structured and result-oriented learning programs."
+        "text": "With a team of certified trainers and internationally recognized teaching methodologies, Slingshot Consultancy is a trusted partner for English language training. We help individuals achieve their academic, professional, and migration goals through structured and result-oriented learning programs."
       },
       {
         "type": "p",
-        "text": "Looking to improve your English skills or prepare for international exams? Connect with ProPrecision Consultancy today and enroll in our English Training Program!"
+        "text": "Looking to improve your English skills or prepare for international exams? Connect with Slingshot Consultancy today and enroll in our English Training Program!"
       }
     ]
   }

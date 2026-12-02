@@ -137,7 +137,7 @@ export function PageHero({ kind = 'band', title, lede, image, crumbs, meta, cta 
 
 export const firstSentence = (a: Article) => {
   const b = a.blocks.find(x => x.type === 'p')
-  return b && b.type === 'p' ? b.text.replaceAll('ProPrecisionConsultancy', 'ProPrecision Consultancy').split(/(?<=\.)\s/)[0] : undefined
+  return b && b.type === 'p' ? b.text.split(/(?<=\.)\s/)[0] : undefined
 }
 
 export function ArticleBody({ article }: { article: Article }) {
@@ -150,11 +150,11 @@ export function ArticleBody({ article }: { article: Article }) {
         if (i === last && /connect with/i.test(b.text))
           return (
             <div key={i} className="!mt-12 rounded-2xl border-l-0 bg-navy p-8 text-white sm:p-10">
-              <p className="!text-white font-serif !text-3xl !leading-tight">{b.text.replace('ProPrecisionConsultancy', 'ProPrecision Consultancy')}</p>
+              <p className="!text-white font-serif !text-3xl !leading-tight">{b.text}</p>
               <Link href="/contact" className="btn btn-gold mt-6">Get a free assessment<Icon name="arrow" className="size-5" /></Link>
             </div>
           )
-        return <p key={i}>{b.text.replaceAll('ProPrecisionConsultancy', 'ProPrecision Consultancy')}</p>
+        return <p key={i}>{b.text}</p>
       })}
     </div>
   )

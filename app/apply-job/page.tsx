@@ -5,7 +5,7 @@ import { Icon } from '@/components/Icon'
 import { PageHero } from '@/components/Sections'
 import { media } from '@/lib/site'
 
-export const metadata: Metadata = { title: 'Apply for a Job', description: 'Apply for a domestic or international job offer through ProPrecision Consultancy.' }
+export const metadata: Metadata = { title: 'Apply for a Job', description: 'Apply for a domestic or international job offer through Slingshot Consultancy.' }
 
 export default async function ApplyPage({ searchParams }: { searchParams: Promise<{ job?: string; country?: string }> }) {
   const { job, country } = await searchParams
