@@ -9,15 +9,16 @@ const services = [...visas.map(v => `${v.label} visa & immigration`), ...sectors
 export function ContactForm({ service = '', message = '', submitLabel = 'Send message' }: { service?: string; message?: string; submitLabel?: string }) {
   const [f, setF] = useState<Fields>({ name: '', email: '', phone: '', service, message })
   const [errors, setErrors] = useState<Partial<Fields>>({})
-  const [sent, setSent] = useState(false)
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'failed'>('idle')
+  const [failure, setFailure] = useState('')
 
   const set = (k: keyof Fields) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
     setF({ ...f, [k]: e.target.value })
     setErrors({ ...errors, [k]: undefined })
-    setSent(false)
+    if (status !== 'sending') setStatus('idle')
   }
 
-  const submit = (e: React.FormEvent) => {
+  const submit = async (e: React.FormEvent) => {
     e.preventDefault()
     const next: Partial<Fields> = {}
     if (f.name.trim().length < 2) next.name = 'Enter your full name.'
@@ -27,9 +28,12 @@ export function ContactForm({ service = '', message = '', submitLabel = 'Send me
     if (f.message.trim().length < 10) next.message = 'Tell us a little more (at least 10 characters).'
     setErrors(next)
     if (Object.keys(next).length) return
-    const body = `Name: ${f.name}\nEmail: ${f.email}\nPhone: ${f.phone || '-'}\nService: ${f.service}\n\n${f.message}`
-    window.location.href = `mailto:${contact.email}?subject=${encodeURIComponent(`Enquiry: ${f.service}`)}&body=${encodeURIComponent(body)}`
-    setSent(true)
+    setStatus('sending')
+    const res = await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...f, website: new FormData(e.currentTarget as HTMLFormElement).get('website') }) }).catch(() => null)
+    const data = await res?.json().catch(() => ({}))
+    if (res?.ok) return setStatus('sent')
+    setFailure(data?.error ?? 'We could not send your message. Check your connection and try again.')
+    setStatus('failed')
   }
 
   const field = 'mt-2 block min-h-12 w-full rounded-xl border border-navy/12 bg-white px-4 text-[15px] outline-none transition focus:border-gold focus:ring-4 focus:ring-gold/20 aria-[invalid=true]:border-red-500'
@@ -62,8 +66,9 @@ export function ContactForm({ service = '', message = '', submitLabel = 'Send me
         {err('message')}
       </label>
       <div className="flex flex-col gap-3 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
-        <button type="submit" className="btn btn-gold w-full sm:w-auto">{submitLabel}</button>
-        <p aria-live="polite" className="text-sm text-muted">{sent ? 'Your email app opened with your message ready. Press send there to reach us.' : `Or call us on ${contact.phone}`}</p>
+        <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
+        <button type="submit" disabled={status === 'sending'} className="btn btn-gold w-full disabled:cursor-wait disabled:opacity-70 sm:w-auto">{status === 'sending' ? 'Sending…' : submitLabel}</button>
+        <p aria-live="polite" className={`text-sm ${status === 'failed' ? 'text-red-700' : 'text-muted'}`}>{status === 'sent' ? 'Thank you. Your message reached our team and we will reply soon.' : status === 'failed' ? failure : `Or call us on ${contact.phone}`}</p>
       </div>
     </form>
   )

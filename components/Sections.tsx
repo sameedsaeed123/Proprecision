@@ -4,14 +4,14 @@ import type { Article, NavLink } from '@/lib/types'
 import { contact, faqs } from '@/lib/site'
 import { Icon } from './Icon'
 
-export function CtaBand({ title = 'Get your free assessment today', button = 'Send a message' }: { title?: string; button?: string }) {
+export function CtaBand({ title = 'Get your free assessment today', button = 'Send a message', href = '/contact' }: { title?: string; button?: string; href?: string }) {
   return (
     <section className="relative isolate overflow-hidden bg-gold">
       <div aria-hidden="true" className="contours -z-10 [--cx:100%] [--cy:50%] [--cr:55%] [--cl:rgb(10_15_28/0.13)]" />
       <div className="wrap flex flex-col gap-8 py-16 md:flex-row md:items-center md:gap-10 lg:py-20">
         <h2 className="display shrink-0 text-[clamp(2.6rem,5.5vw,4.5rem)] text-navy">{title}</h2>
         <span aria-hidden="true" className="hidden h-px flex-1 bg-navy/40 md:block" />
-        <Link href="/contact" className="btn btn-navy w-full md:w-auto">{button}<Icon name="arrow" className="size-5" /></Link>
+        <Link href={href} className="btn btn-navy w-full md:w-auto">{button}<Icon name="arrow" className="size-5" /></Link>
       </div>
     </section>
   )

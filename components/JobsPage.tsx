@@ -19,7 +19,7 @@ export function JobsPage({ type, title, image }: { type: 'domestic' | 'internati
         </nav>
         <JobBoard jobs={list} />
       </section>
-      <CtaBand title="Can’t find your role?" button="Send us your CV" />
+      <CtaBand title="Can’t find your role?" button="Send us your CV" href="/apply-job" />
     </>
   )
 }

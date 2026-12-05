@@ -25,3 +25,18 @@ All page copy and job listings come from the original site and live in `lib/arti
 ## Media
 
 All photos and the hero video are stored in `public/media`, compressed (photos are WebP at 44–109 KB each; the video is 386 KB, with a 136 KB version for phones). Everything is free to use: photos from Pexels and Unsplash, and the hero clip from Pexels. To swap a picture, replace the file in `public/media` or edit `media` in `lib/site.ts`.
+
+## Form emails
+
+The job application form (`/apply-job`) and the contact form send email through SMTP to `hr@slingshot.ae`, with the applicant's CV attached. Set these environment variables in Vercel (or `.env.local` for local testing):
+
+```
+SMTP_HOST=smtp.office365.com
+SMTP_PORT=587
+SMTP_USER=hr@slingshot.ae
+SMTP_PASS=your-mailbox-or-app-password
+MAIL_FROM=hr@slingshot.ae
+MAIL_TO=hr@slingshot.ae
+```
+
+Use your mail provider's SMTP settings (Google Workspace: `smtp.gmail.com`, port 465, with an app password). `MAIL_TO` defaults to `hr@slingshot.ae`.
