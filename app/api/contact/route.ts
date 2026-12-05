@@ -15,7 +15,7 @@ export async function POST(req: Request) {
     await sendMail({
       subject: `Enquiry: ${f.service} | ${f.name}`,
       replyTo: f.email,
-      html: emailHtml({ eyebrow: 'New website enquiry', title: f.service, intro: `${f.name} sent an enquiry through the website contact form.`, sections, note: f.message, replyTo: f.email }),
+      html: emailHtml({ eyebrow: 'New website enquiry', title: f.service, intro: `${f.name} sent an enquiry through the website contact form.`, sections, note: f.message }),
       text: emailText(f.service, sections, f.message),
     })
   } catch (e) {

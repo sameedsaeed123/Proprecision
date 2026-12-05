@@ -27,7 +27,7 @@ export async function POST(req: Request) {
     await sendMail({
       subject: `Job application: ${a.position} | ${a.name}`,
       replyTo: a.email,
-      html: emailHtml({ eyebrow: 'New job application', title, intro: `${a.name} applied for ${a.position} through the website. The CV is attached to this email.`, sections, note: a.message, replyTo: a.email }),
+      html: emailHtml({ eyebrow: 'New job application', title, intro: `${a.name} applied for ${a.position} through the website. The CV is attached to this email.`, sections, note: a.message }),
       text: emailText(title, sections, a.message),
       attachments: [{ filename: file!.name, content: Buffer.from(await file!.arrayBuffer()), contentType: file!.type || undefined }],
     })

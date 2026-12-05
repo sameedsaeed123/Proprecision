@@ -29,9 +29,12 @@ export function ContactForm({ service = '', message = '', submitLabel = 'Send me
     setErrors(next)
     if (Object.keys(next).length) return
     setStatus('sending')
-    const res = await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...f, website: new FormData(e.currentTarget as HTMLFormElement).get('website') }) }).catch(() => null)
+    const res = await fetch('/api/contact', { method: 'POST', signal: AbortSignal.timeout(60000), headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...f, website: new FormData(e.currentTarget as HTMLFormElement).get('website') }) }).catch(() => null)
     const data = await res?.json().catch(() => ({}))
-    if (res?.ok) return setStatus('sent')
+    if (res?.ok) {
+      setF({ name: '', email: '', phone: '', service, message: '' })
+      return setStatus('sent')
+    }
     setFailure(data?.error ?? 'We could not send your message. Check your connection and try again.')
     setStatus('failed')
   }

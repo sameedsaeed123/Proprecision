@@ -1,6 +1,6 @@
 'use client'
 
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { contact } from '@/lib/site'
 import { applicationFields, availability, countries, cvMaxBytes, cvTypes, emirates, experience, industries, jobTypes, validateApplication, workModels, type Application } from '@/lib/recruitment'
 import { Icon } from './Icon'
@@ -8,6 +8,7 @@ import { Icon } from './Icon'
 type Key = keyof Application
 const labels: Record<Key, string> = { name: 'Full name', email: 'Email', phone: 'Mobile / WhatsApp', nationality: 'Nationality', country: 'Country', state: 'State / Emirate', city: 'City', zip: 'Zip / Postal code', position: 'Position applying for', industry: 'Industry', workModel: 'Work model', experience: 'Total experience', availability: 'Available to start', jobType: 'Job location', salary: 'Expected salary', passport: 'Valid passport', message: 'Cover note', consent: 'Consent', cv: 'CV / Resume' }
 const blank = Object.fromEntries([...applicationFields, 'cv'].map(k => [k, ''])) as Application
+const draftKey = 'slingshot-application'
 
 export function RecruitmentForm({ position = '', jobType = '' }: { position?: string; jobType?: string }) {
   const [a, setA] = useState<Application>({ ...blank, position, jobType, country: 'United Arab Emirates' })
@@ -17,6 +18,19 @@ export function RecruitmentForm({ position = '', jobType = '' }: { position?: st
   const [failure, setFailure] = useState('')
   const summary = useRef<HTMLDivElement>(null)
   const uae = a.country === 'United Arab Emirates'
+
+  useEffect(() => {
+    const saved = JSON.parse(localStorage.getItem(draftKey) ?? 'null')
+    if (saved) setA(d => ({ ...d, ...saved, ...(position ? { position } : {}), ...(jobType ? { jobType } : {}), cv: '', consent: '' }))
+  }, [position, jobType])
+
+  useEffect(() => {
+    if (status === 'sent') return
+    const t = setTimeout(() => localStorage.setItem(draftKey, JSON.stringify({ ...a, cv: '', consent: '' })), 400)
+    return () => clearTimeout(t)
+  }, [a, status])
+
+  const blur = (k: Key) => () => { if (a[k].trim()) setErrors(e => ({ ...e, [k]: validateApplication(a)[k] })) }
 
   const update = (k: Key, v: string) => {
     const next = { ...a, [k]: v, ...(k === 'country' ? { state: '' } : {}) }
@@ -46,11 +60,18 @@ export function RecruitmentForm({ position = '', jobType = '' }: { position?: st
     }
     setStatus('sending')
     const body = new FormData(e.currentTarget)
-    const res = await fetch('/api/apply', { method: 'POST', body }).catch(() => null)
+    const res = await fetch('/api/apply', { method: 'POST', body, signal: AbortSignal.timeout(60000) }).catch(() => null)
     const data = await res?.json().catch(() => ({}))
-    if (res?.ok) return setStatus('sent')
-    if (data?.errors) setErrors(data.errors)
-    setFailure(data?.error ?? (data?.errors ? 'Some details need fixing. Check the highlighted fields.' : 'We could not send your application. Check your connection and try again.'))
+    if (res?.ok) {
+      localStorage.removeItem(draftKey)
+      setStatus('sent')
+      return requestAnimationFrame(() => document.getElementById('form')?.scrollIntoView({ behavior: 'smooth', block: 'start' }))
+    }
+    if (data?.errors) {
+      setErrors(data.errors)
+      requestAnimationFrame(() => summary.current?.focus())
+    }
+    setFailure(data?.error ?? (data?.errors ? 'Some details need fixing. Check the highlighted fields.' : res ? 'We could not send your application. Please try again in a few minutes.' : 'We could not reach our server. Check your connection and try again. Your answers are saved.'))
     setStatus('failed')
   }
 
@@ -65,7 +86,7 @@ export function RecruitmentForm({ position = '', jobType = '' }: { position?: st
 
   const field = 'mt-2 block min-h-12 w-full rounded-xl border border-navy/12 bg-white px-4 text-[15px] font-normal outline-none transition focus:border-gold focus:ring-4 focus:ring-gold/20 aria-[invalid=true]:border-red-600'
   const err = (k: Key) => errors[k] && <p id={`${k}-error`} className="mt-1.5 flex gap-1.5 text-sm font-normal text-red-700"><Icon name="x" className="mt-0.5 size-4 shrink-0" />{errors[k]}</p>
-  const a11y = (k: Key) => ({ id: k, name: k, 'aria-invalid': !!errors[k], 'aria-describedby': errors[k] ? `${k}-error` : undefined })
+  const a11y = (k: Key) => ({ id: k, name: k, onBlur: blur(k), 'aria-invalid': !!errors[k], 'aria-describedby': errors[k] ? `${k}-error` : undefined })
   const opt = (k: Key, hint?: string) => <>{labels[k]}{hint && <span className="font-normal text-muted"> {hint}</span>}</>
   const text = (k: Key, props: React.InputHTMLAttributes<HTMLInputElement> = {}, hint?: string, span = '') => (
     <label className={`text-sm font-medium ${span}`}>{opt(k, hint)}

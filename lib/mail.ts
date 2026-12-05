@@ -7,7 +7,7 @@ const esc = (s: string) => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt
 
 type Section = { title: string; rows: [string, string][] }
 
-export function emailHtml({ eyebrow, title, intro, sections, note, replyTo }: { eyebrow: string; title: string; intro: string; sections: Section[]; note?: string; replyTo: string }) {
+export function emailHtml({ eyebrow, title, intro, sections, note }: { eyebrow: string; title: string; intro: string; sections: Section[]; note?: string }) {
   const font = "font-family:'Helvetica Neue',Helvetica,Arial,sans-serif"
   const rows = (s: Section) => s.rows.filter(([, v]) => v.trim()).map(([k, v], i) => `
               <tr>
@@ -40,9 +40,7 @@ export function emailHtml({ eyebrow, title, intro, sections, note, replyTo }: { 
             <p style="${font};margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#8a6d2a">Message</p>
             <div style="${font};padding:18px 20px;background:#faf7f0;border-left:3px solid #c8a44e;border-radius:4px;font-size:15px;line-height:1.65;color:#0a0f1c;white-space:pre-wrap">${esc(note)}</div>
           </td></tr>` : ''}
-        <tr><td style="padding:32px 40px 40px">
-          <a href="mailto:${esc(replyTo)}" style="${font};display:inline-block;padding:14px 26px;background:#c8a44e;color:#0a0f1c;font-size:15px;font-weight:700;text-decoration:none;border-radius:10px">Reply to ${esc(replyTo)}</a>
-        </td></tr>
+        <tr><td style="height:40px;line-height:40px;font-size:0">&nbsp;</td></tr>
         <tr><td style="background:#0a0f1c;padding:24px 40px">
           <p style="${font};margin:0;font-size:12px;line-height:1.7;color:#a9adb8">Sent from the Slingshot Consultancy website<br>${esc(contact.address)}<br><a href="tel:${contact.tel}" style="color:#c8a44e;text-decoration:none">${esc(contact.phone)}</a></p>
         </td></tr>
