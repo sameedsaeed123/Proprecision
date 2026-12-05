@@ -75,10 +75,10 @@ export const canadaPrograms = ['Atlantic Immigration Program', 'Canada Express E
 export const canadaPathways = ['Express Entry', 'Provincial Nominee Programs', 'Federal Programs – AIP', 'Federal Programs – RNRP', 'Federal Skilled Worker Program', 'Federal Skilled Trades Program', 'Quebec immigration programs']
 
 export const reasons = [
-  { title: 'Long standing', text: 'We stepped in 25 years ago and are still touching people across countries with dreams of studying or migrating abroad. A strong group of veterans backs our team to boost your visa success.' },
-  { title: 'Success stories', text: 'Our expert team of immigration and study abroad counsellors is the backbone of making 1000s of successful visas.' },
+  { title: 'Long standing', text: 'We stepped in 25 years ago and are still touching people across countries with dreams of working or migrating abroad. A strong group of veterans backs our team to boost your visa success.' },
+  { title: 'Success stories', text: 'Our expert team of immigration and recruitment consultants is the backbone of making 1000s of successful visas.' },
   { title: 'Professional service', text: 'We offer personalized consultations by assisting in choosing the right program for the right person. Transparency and legitimacy are our brand identity now and forever.' },
-  { title: 'We are registered', text: 'Legitimacy begins with being registered. Slingshot Consultancy is a certified organization eligible to provide services for immigration and overseas education.' },
+  { title: 'We are registered', text: 'Legitimacy begins with being registered. Slingshot Consultancy is a certified organization eligible to provide services for immigration and recruitment.' },
 ]
 
 export const testimonials = [
@@ -100,9 +100,9 @@ export const news = [
 ]
 
 export const faqs = [
-  { q: 'When was Slingshot Consultancy founded?', a: 'Slingshot Consultancy was established by a group of immigration lawyers in 1998, and has been providing hassle-free immigration and overseas education services from Dubai ever since.' },
-  { q: 'Which countries can you help me move to?', a: 'We handle visa and immigration services for the US, the UK, Canada, Australia, New Zealand and Europe, and overseas education for Canada, Australia, the UK, Germany, New Zealand and the USA.' },
-  { q: 'Are you a registered consultancy?', a: 'Yes. Slingshot Consultancy is a certified organization eligible to provide services for immigration and overseas education. Transparency and legitimacy are our brand identity.' },
+  { q: 'When was Slingshot Consultancy founded?', a: 'Slingshot Consultancy was established by a group of immigration lawyers in 1998, and has been providing hassle-free immigration and recruitment services from Dubai ever since.' },
+  { q: 'Which countries can you help me move to?', a: 'We handle visa and immigration services for the US, the UK, Canada, Australia, New Zealand and Europe, and recruit staff for employers in the UAE and overseas.' },
+  { q: 'Are you a registered consultancy?', a: 'Yes. Slingshot Consultancy is a certified organization eligible to provide services for immigration and recruitment. Transparency and legitimacy are our brand identity.' },
   { q: 'Do you recruit staff for employers?', a: 'Yes. Our domestic and overseas recruitment team supplies skilled manpower for engineering works, facility management, civil and construction, oil and gas, automobile, hospitality and health care.' },
   { q: 'How do I get started?', a: `Get a free assessment. Call ${'+971 04 576 0814'}, email info@slingshot.ae or send us a message, and an advisor will guide you to the right program. Our office is open 09:00 am to 06:00 pm.` },
 ]

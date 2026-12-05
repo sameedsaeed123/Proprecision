@@ -1,6 +1,6 @@
 # Slingshot Consultancy website
 
-A Next.js 15 redesign of the Slingshot Consultancy site (immigration, study abroad and overseas recruitment from Dubai), styled after boundless.com in a gold (#c8a44e), navy (#0a0f1c) and ivory palette.
+A Next.js 15 redesign of the Slingshot Consultancy site (immigration and recruitment from Dubai), styled after boundless.com in a gold (#c8a44e), navy (#0a0f1c) and ivory palette.
 
 ## Run it
 

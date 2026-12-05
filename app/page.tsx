@@ -24,13 +24,13 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/50 to-navy/5 sm:bg-none sm:bg-[radial-gradient(ellipse_at_center,rgb(10_15_28/0.25),rgb(10_15_28/0.7))]" />
           <div className="wrap relative pb-9 pt-28 sm:py-24 sm:text-center">
             <h1 className="display animate-rise max-w-5xl text-[clamp(3.4rem,14vw,6rem)] leading-[0.92] text-white [text-wrap:balance] sm:mx-auto">
-              Immigration & study abroad, <em className="text-gold">from Dubai</em>
+              Immigration & recruitment, <em className="text-gold">from Dubai</em>
             </h1>
             <p className="animate-rise mt-5 text-[17px] leading-snug text-white/85 [animation-delay:150ms] sm:hidden">
-              Visas, PR and study for 6 destinations, since 1998.
+              Visas, PR and jobs across 6 destinations, since 1998.
             </p>
             <p className="animate-rise mx-auto mt-7 hidden max-w-2xl text-lg leading-relaxed text-white/90 [animation-delay:150ms] sm:block">
-              Founded by immigration lawyers in 1998, we guide students, professionals and families to Canada, Australia, the UK, the US, New Zealand and Europe.
+              Founded by immigration lawyers in 1998, we guide professionals, workers and families to Canada, Australia, the UK, the US, New Zealand and Europe.
             </p>
             <div className="animate-rise mt-8 flex flex-col justify-center gap-3 [animation-delay:300ms] sm:mt-10 sm:flex-row">
               <Link href="/contact" className="btn btn-gold min-h-14 w-full text-base sm:w-auto">Book a free consultation<Icon name="arrow" className="size-5" /></Link>
@@ -78,8 +78,8 @@ export default function Home() {
             Founded by immigration lawyers in <span className="text-gold-deep">1998</span>. Still guiding families from Dubai.
           </h2>
           <div className="grid gap-5 text-lg leading-relaxed text-muted">
-            <p>Slingshot Consultancy is an immigration and overseas education firm. For over 25 years we have provided hassle-free immigration services to countries like Canada and Australia.</p>
-            <p>We also deliver overseas education services for Canada, Australia, the UK, Germany, New Zealand and the USA, for students and working professionals alike.</p>
+            <p>Slingshot Consultancy is an immigration and recruitment firm. For over 25 years we have provided hassle-free immigration services to countries like Canada and Australia.</p>
+            <p>We also recruit skilled manpower for employers in the UAE and overseas, across engineering, construction, oil and gas, hospitality, health care and more.</p>
             <Link href="/contact" className="btn btn-gold mt-3 justify-self-start">Talk to an advisor<Icon name="arrow" className="size-5" /></Link>
           </div>
         </div>
