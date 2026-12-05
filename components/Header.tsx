@@ -79,7 +79,7 @@ export function Header() {
       <header ref={ref} className={`sticky top-0 z-50 bg-white/95 backdrop-blur transition-shadow duration-300 ${scrolled ? 'shadow-[0_10px_30px_-18px_rgb(10_15_28/0.35)]' : ''}`}>
         <div className="wrap flex h-20 items-center justify-between gap-6">
           <Link href="/" className="shrink-0" aria-label="Slingshot Consultancy, home">
-            <Image src="/logo.png" alt="Slingshot Consultancy" width={1127} height={256} priority className="h-11 w-auto sm:h-14 lg:h-11 xl:h-14" />
+            <Image src="/logo.png" alt="Slingshot Consultancy" width={1376} height={320} priority className="h-11 w-auto sm:h-14 lg:h-11 xl:h-14" />
           </Link>
 
           <nav aria-label="Main" className="hidden lg:block">
@@ -169,7 +169,7 @@ export function Header() {
           <div aria-hidden="true" className="contours [--cr:80%]" />
           <div className="relative flex h-20 shrink-0 items-center justify-between border-b border-white/10 px-6">
             <Link href="/" aria-label="Slingshot Consultancy, home">
-              <Image src="/logo-white.png" alt="Slingshot Consultancy" width={1127} height={256} className="h-11 w-auto" />
+              <Image src="/logo-white.png" alt="Slingshot Consultancy" width={1309} height={320} className="h-11 w-auto" />
             </Link>
             <button ref={closeRef} type="button" onClick={() => setMobile(false)} aria-label="Close menu" className="grid size-12 place-items-center rounded-full bg-white/10 text-white ring-1 ring-white/15 transition hover:bg-gold hover:text-navy active:scale-95">
               <Icon name="x" className="size-6" />

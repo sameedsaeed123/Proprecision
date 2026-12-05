@@ -18,7 +18,7 @@ export function Footer() {
       <div className="wrap grid gap-12 border-b border-white/10 py-16 lg:grid-cols-[1.1fr_2fr] lg:gap-20">
         <div>
           <Link href="/" className="inline-block" aria-label="Slingshot Consultancy, home">
-            <Image src="/logo-white.png" alt="Slingshot Consultancy" width={1127} height={256} className="h-16 w-auto" />
+            <Image src="/logo-white.png" alt="Slingshot Consultancy" width={1309} height={320} className="h-16 w-auto" />
           </Link>
           <p className="mt-6 max-w-sm font-serif text-3xl leading-tight">Your global journey starts here. Trusted visa experts in Dubai.</p>
           <div className="mt-8">
