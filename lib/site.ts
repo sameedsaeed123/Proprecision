@@ -8,7 +8,7 @@ export const summary = (a?: Article) => {
 export const contact = {
   phone: '+971 04 576 0814',
   tel: '+971045760814',
-  email: 'info@proprecisionconsultancy.com',
+  email: 'info@slingshot.ae',
   address: 'Office No: 3, 3rd Floor, Liberty Building, Al Garhoud, Dubai, UAE',
   po: 'P.O. Box: 88458',
   hours: '09:00 am to 06:00 pm',
@@ -104,5 +104,5 @@ export const faqs = [
   { q: 'Which countries can you help me move to?', a: 'We handle visa and immigration services for the US, the UK, Canada, Australia, New Zealand and Europe, and overseas education for Canada, Australia, the UK, Germany, New Zealand and the USA.' },
   { q: 'Are you a registered consultancy?', a: 'Yes. Slingshot Consultancy is a certified organization eligible to provide services for immigration and overseas education. Transparency and legitimacy are our brand identity.' },
   { q: 'Do you recruit staff for employers?', a: 'Yes. Our domestic and overseas recruitment team supplies skilled manpower for engineering works, facility management, civil and construction, oil and gas, automobile, hospitality and health care.' },
-  { q: 'How do I get started?', a: `Get a free assessment. Call ${'+971 04 576 0814'}, email info@proprecisionconsultancy.com or send us a message, and an advisor will guide you to the right program. Our office is open 09:00 am to 06:00 pm.` },
+  { q: 'How do I get started?', a: `Get a free assessment. Call ${'+971 04 576 0814'}, email info@slingshot.ae or send us a message, and an advisor will guide you to the right program. Our office is open 09:00 am to 06:00 pm.` },
 ]
