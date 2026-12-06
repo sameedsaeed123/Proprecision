@@ -22,7 +22,7 @@ All page copy and job listings come from the original site and live in `lib/arti
 
 ## Media
 
-All photos and the hero video are stored in `public/media`, compressed (photos are WebP at 44–109 KB each; the video is 386 KB, with a 136 KB version for phones). Everything is free to use: photos from Pexels and Unsplash, and the hero clip from Pexels. To swap a picture, replace the file in `public/media` or edit `media` in `lib/site.ts`.
+All photos and the hero video are stored in `public/media`, compressed (photos are WebP at 44–109 KB each; the hero video is a 1.8 MB 720p clip with a 0.7 MB version for phones). Everything is free to use: photos from Pexels and Unsplash, and the hero clip from Pexels (video 8061446). To swap a picture, replace the file in `public/media` or edit `media` in `lib/site.ts`.
 
 ## Form emails (Zoho Mail)
 

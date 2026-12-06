@@ -31,5 +31,5 @@ export function HeroVideo({ src, mobileSrc, poster, fallback }: { src: string; m
     // eslint-disable-next-line @next/next/no-img-element
     return <img src={fallback} alt="" aria-hidden="true" className="absolute inset-0 size-full animate-[kenburns_24s_ease-in-out_infinite_alternate] object-cover" />
 
-  return <video ref={ref} className="absolute inset-0 size-full object-cover object-[15%_center] md:object-center" src={src} poster={poster} muted loop playsInline preload="metadata" aria-hidden="true" onError={() => setFailed(true)} />
+  return <video ref={ref} className="absolute inset-0 size-full object-cover object-[42%_center] md:object-center" src={src} poster={poster} muted loop playsInline preload="metadata" aria-hidden="true" onError={() => setFailed(true)} />
 }

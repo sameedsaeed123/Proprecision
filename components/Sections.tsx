@@ -68,7 +68,7 @@ function Crumbs({ crumbs }: { crumbs: Crumb[] }) {
 function HeroActions({ cta }: { cta?: { label: string; href: string } }) {
   return (
     <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-      <Link href={cta?.href ?? '/contact'} className="btn btn-gold">{cta?.label ?? 'Hire staff'}<Icon name="arrow" className="size-5" /></Link>
+      <Link href={cta?.href ?? '/apply-job'} className="btn btn-gold">{cta?.label ?? 'Get hired'}<Icon name="arrow" className="size-5" /></Link>
       <a href={`tel:${contact.tel}`} className="btn btn-outline"><Icon name="phone" className="size-5" />{contact.phone}</a>
     </div>
   )

@@ -130,7 +130,7 @@ export function Header() {
                 <span className="block whitespace-nowrap text-[15px] font-semibold">{contact.phone}</span>
               </span>
             </a>
-            <Link href="/contact" className="btn btn-gold hidden xl:inline-flex">Hire staff</Link>
+            <Link href="/apply-job" className="btn btn-gold hidden xl:inline-flex">Get hired</Link>
           </div>
 
           <button
@@ -217,7 +217,7 @@ export function Header() {
             style={{ transitionDelay: mobile ? '450ms' : '0ms' }}
             className={`relative shrink-0 border-t border-white/10 bg-navy-2/80 px-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-5 transition duration-500 ${mobile ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'}`}
           >
-            <Link href="/contact" className="btn btn-gold min-h-14 w-full text-base">Hire staff<Icon name="arrow" className="size-5" /></Link>
+            <Link href="/apply-job" className="btn btn-gold min-h-14 w-full text-base">Get hired<Icon name="arrow" className="size-5" /></Link>
             <div className="mt-4 grid grid-cols-2 gap-3 text-sm">
               <a href={`tel:${contact.tel}`} className="flex min-h-12 items-center justify-center gap-2 rounded-xl ring-1 ring-white/15 transition hover:bg-white/5"><Icon name="phone" className="size-4 text-gold" />Call us</a>
               <a href={`mailto:${contact.email}`} className="flex min-h-12 items-center justify-center gap-2 rounded-xl ring-1 ring-white/15 transition hover:bg-white/5"><Icon name="mail" className="size-4 text-gold" />Email us</a>

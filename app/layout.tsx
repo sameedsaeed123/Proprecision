@@ -28,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 gap-2 border-t border-navy/10 bg-white/95 p-2 backdrop-blur lg:hidden">
           <a href={`tel:${contact.tel}`} className="btn btn-outline min-h-12"><Icon name="phone" className="size-5" />Call us</a>
-          <Link href="/contact" className="btn btn-gold min-h-12">Hire staff</Link>
+          <Link href="/apply-job" className="btn btn-gold min-h-12">Get hired</Link>
         </div>
       </body>
     </html>

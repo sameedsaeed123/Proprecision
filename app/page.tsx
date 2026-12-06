@@ -28,7 +28,7 @@ export default function Home() {
     <>
       <section className="px-2 pt-2 sm:px-4 sm:pt-4">
         <div className="relative isolate flex min-h-[calc(100svh-12.5rem)] items-end overflow-hidden rounded-[14px] bg-navy sm:min-h-[calc(100svh-8.5rem)] sm:items-center lg:min-h-[44rem]">
-          <HeroVideo src={media.heroVideo} mobileSrc={media.heroVideoMobile} poster={media.heroPoster} fallback={media.airport} />
+          <HeroVideo src={media.heroVideo} mobileSrc={media.heroVideoMobile} poster={media.heroPoster} fallback={media.heroPoster} />
           <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/50 to-navy/5 sm:bg-none sm:bg-[radial-gradient(ellipse_at_center,rgb(10_15_28/0.25),rgb(10_15_28/0.7))]" />
           <div className="wrap relative pb-9 pt-28 sm:py-24 sm:text-center">
             <h1 className="display animate-rise max-w-5xl text-[clamp(3.4rem,14vw,6rem)] leading-[0.92] text-white [text-wrap:balance] sm:mx-auto">
@@ -41,7 +41,7 @@ export default function Home() {
               We connect employers with skilled, semi-skilled and professional staff, and help job seekers find real roles in the UAE and abroad.
             </p>
             <div className="animate-rise mt-8 flex flex-col justify-center gap-3 [animation-delay:300ms] sm:mt-10 sm:flex-row">
-              <Link href="/contact" className="btn btn-gold min-h-14 w-full text-base sm:w-auto">Hire staff<Icon name="arrow" className="size-5" /></Link>
+              <Link href="/apply-job" className="btn btn-gold min-h-14 w-full text-base sm:w-auto">Get hired<Icon name="arrow" className="size-5" /></Link>
               <Link href="/international-jobs" className="btn btn-light hidden sm:inline-flex">Browse jobs</Link>
             </div>
           </div>
@@ -188,7 +188,7 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <Link href="/contact" className="btn btn-gold mt-12 self-start">Hire staff<Icon name="arrow" className="size-5" /></Link>
+          <Link href="/apply-job" className="btn btn-gold mt-12 self-start">Get hired<Icon name="arrow" className="size-5" /></Link>
         </Panel>
       </StickySplit>
 
