@@ -5,7 +5,7 @@ import { useMemo, useState } from 'react'
 import type { Job } from '@/lib/types'
 import { Icon, type IconName } from './Icon'
 
-const meta: [string, IconName][] = [['Age Limit', 'user'], ['Working Hours', 'clock'], ['Basic Salary', 'wallet'], ['Nationality', 'flag']]
+const meta: [string, IconName][] = [['Age Limit', 'user'], ['Working Hours', 'clock'], ['Nationality', 'flag']]
 const details = ['Probation Period', 'Requirements', 'Benefits', 'Visa Processing Time', 'Additional Info']
 
 export function JobBoard({ jobs }: { jobs: Job[] }) {
@@ -20,7 +20,7 @@ export function JobBoard({ jobs }: { jobs: Job[] }) {
         <label className="relative block">
           <span className="sr-only">Search jobs</span>
           <Icon name="search" className="pointer-events-none absolute left-4 top-1/2 size-5 -translate-y-1/2 text-muted" />
-          <input value={q} onChange={e => setQ(e.target.value)} placeholder="Search by role, salary or nationality" className="min-h-13 w-full rounded-xl bg-ivory pl-12 pr-4 text-[15px] outline-none ring-1 ring-transparent transition focus:bg-white focus:ring-gold" />
+          <input value={q} onChange={e => setQ(e.target.value)} placeholder="Search by role, country or nationality" className="min-h-13 w-full rounded-xl bg-ivory pl-12 pr-4 text-[15px] outline-none ring-1 ring-transparent transition focus:bg-white focus:ring-gold" />
         </label>
         {places.length > 2 && (
           <div role="group" aria-label="Filter by country" className="flex flex-wrap gap-2">

@@ -9,13 +9,13 @@ import { careers, media, reasons, sectors, steps } from '@/lib/site'
 
 const paths = [
   { title: 'Hire skilled people', text: 'Domestic and overseas manpower for engineering, construction, oil and gas, hospitality and health care.', image: media.businesses, href: '/domestic-and-overseas-recruitment/engineering-works', cta: 'Hire with us' },
-  { title: 'Find work overseas', text: 'International job offers with salary, benefits and visa processing time for each role.', image: media.professionals, href: '/international-jobs', cta: 'Browse overseas jobs' },
-  { title: 'Find work in the UAE', text: 'Domestic openings with salary, working hours and requirements, ready to apply for today.', image: media.construction, href: '/domestic-jobs', cta: 'Browse UAE jobs' },
+  { title: 'Find work overseas', text: 'International job offers with benefits and visa processing time for each role.', image: media.professionals, href: '/international-jobs', cta: 'Browse overseas jobs' },
+  { title: 'Find work in the UAE', text: 'Domestic openings with working hours and requirements, ready to apply for today.', image: media.construction, href: '/domestic-jobs', cta: 'Browse UAE jobs' },
 ]
 
 const seeker = [
-  { title: 'International jobs', text: 'Openings overseas with salary, benefits and visa processing time listed for each role.', icon: 'globe', href: '/international-jobs' },
-  { title: 'Domestic jobs', text: 'Openings across the UAE with salary, working hours and requirements for each role.', icon: 'briefcase', href: '/domestic-jobs' },
+  { title: 'International jobs', text: 'Openings overseas with benefits and visa processing time listed for each role.', icon: 'globe', href: '/international-jobs' },
+  { title: 'Domestic jobs', text: 'Openings across the UAE with working hours and requirements for each role.', icon: 'briefcase', href: '/domestic-jobs' },
   { title: 'Send your CV', text: 'Can’t see the right role? Send your CV and our recruiters will contact you when a matching job opens.', icon: 'user', href: '/apply-job' },
 ] as const
 
