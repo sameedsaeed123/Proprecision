@@ -4,7 +4,7 @@ import type { Article, NavLink } from '@/lib/types'
 import { contact, faqs } from '@/lib/site'
 import { Icon } from './Icon'
 
-export function CtaBand({ title = 'Get your free assessment today', button = 'Send a message', href = '/contact' }: { title?: string; button?: string; href?: string }) {
+export function CtaBand({ title = 'Hire skilled people with Slingshot', button = 'Send your requirement', href = '/contact' }: { title?: string; button?: string; href?: string }) {
   return (
     <section className="relative isolate overflow-hidden bg-gold">
       <div aria-hidden="true" className="contours -z-10 [--cx:100%] [--cy:50%] [--cr:55%] [--cl:rgb(10_15_28/0.13)]" />
@@ -38,7 +38,7 @@ export function Faq() {
           ))}
         </div>
         <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-          <Link href="/contact" className="btn btn-gold">Ask an advisor</Link>
+          <Link href="/contact" className="btn btn-gold">Talk to a recruiter</Link>
           <a href={`tel:${contact.tel}`} className="btn btn-outline"><Icon name="phone" className="size-5" />{contact.phone}</a>
         </div>
       </div>
@@ -68,7 +68,7 @@ function Crumbs({ crumbs }: { crumbs: Crumb[] }) {
 function HeroActions({ cta }: { cta?: { label: string; href: string } }) {
   return (
     <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-      <Link href={cta?.href ?? '/contact'} className="btn btn-gold">{cta?.label ?? 'Get a free assessment'}<Icon name="arrow" className="size-5" /></Link>
+      <Link href={cta?.href ?? '/contact'} className="btn btn-gold">{cta?.label ?? 'Hire staff'}<Icon name="arrow" className="size-5" /></Link>
       <a href={`tel:${contact.tel}`} className="btn btn-outline"><Icon name="phone" className="size-5" />{contact.phone}</a>
     </div>
   )
@@ -151,7 +151,7 @@ export function ArticleBody({ article }: { article: Article }) {
           return (
             <div key={i} className="!mt-12 rounded-2xl border-l-0 bg-navy p-8 text-white sm:p-10">
               <p className="!text-white font-serif !text-3xl !leading-tight">{b.text}</p>
-              <Link href="/contact" className="btn btn-gold mt-6">Get a free assessment<Icon name="arrow" className="size-5" /></Link>
+              <Link href="/contact" className="btn btn-gold mt-6">Send your requirement<Icon name="arrow" className="size-5" /></Link>
             </div>
           )
         return <p key={i}>{b.text}</p>

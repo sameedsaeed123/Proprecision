@@ -11,9 +11,9 @@ const serif = Instrument_Serif({ weight: '400', subsets: ['latin'], variable: '-
 const sans = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' })
 
 export const metadata: Metadata = {
-  title: { default: 'Slingshot Consultancy | Immigration and recruitment from Dubai', template: '%s | Slingshot Consultancy' },
-  description: 'Immigration and recruitment from Dubai since 1998. Visas for the US, UK, Canada, Australia, New Zealand and Europe.',
-  openGraph: { title: 'Slingshot Consultancy', description: 'Immigration and recruitment from Dubai.', images: ['/logo.png'] },
+  title: { default: 'Slingshot Consultancy | Recruitment agency in Dubai', template: '%s | Slingshot Consultancy' },
+  description: 'Recruitment and manpower supply from Dubai for engineering, construction, oil and gas, hospitality, health care and more.',
+  openGraph: { title: 'Slingshot Consultancy', description: 'Recruitment and manpower supply from Dubai.', images: ['/logo.png'] },
 }
 
 export const viewport: Viewport = { themeColor: '#0a0f1c' }
@@ -28,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 gap-2 border-t border-navy/10 bg-white/95 p-2 backdrop-blur lg:hidden">
           <a href={`tel:${contact.tel}`} className="btn btn-outline min-h-12"><Icon name="phone" className="size-5" />Call us</a>
-          <Link href="/contact" className="btn btn-gold min-h-12">Free assessment</Link>
+          <Link href="/contact" className="btn btn-gold min-h-12">Hire staff</Link>
         </div>
       </body>
     </html>

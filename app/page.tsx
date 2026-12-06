@@ -5,13 +5,21 @@ import { Icon } from '@/components/Icon'
 import { CtaBand, Faq } from '@/components/Sections'
 import { Panel, StickySplit } from '@/components/StickySplit'
 import { Testimonials } from '@/components/Testimonials'
-import { canadaPathways, canadaPrograms, media, news, programs, reasons, sectors, tools, visas } from '@/lib/site'
+import { careers, media, reasons, sectors, steps } from '@/lib/site'
 
 const paths = [
-  { title: 'Move abroad, together', text: 'Green Cards, PR and family routes for the US, UK, Canada, Australia, New Zealand and Europe.', image: media.families, href: '/visa-and-immigration-services/canada', cta: 'Explore visa routes' },
   { title: 'Hire skilled people', text: 'Domestic and overseas manpower for engineering, construction, oil and gas, hospitality and health care.', image: media.businesses, href: '/domestic-and-overseas-recruitment/engineering-works', cta: 'Hire with us' },
-  { title: 'Find work overseas', text: 'Live domestic and international job offers with salary, benefits and visa processing time.', image: media.professionals, href: '/international-jobs', cta: 'Browse open jobs' },
+  { title: 'Find work overseas', text: 'International job offers with salary, benefits and visa processing time for each role.', image: media.professionals, href: '/international-jobs', cta: 'Browse overseas jobs' },
+  { title: 'Find work in the UAE', text: 'Domestic openings with salary, working hours and requirements, ready to apply for today.', image: media.construction, href: '/domestic-jobs', cta: 'Browse UAE jobs' },
 ]
+
+const seeker = [
+  { title: 'International jobs', text: 'Openings overseas with salary, benefits and visa processing time listed for each role.', icon: 'globe', href: '/international-jobs' },
+  { title: 'Domestic jobs', text: 'Openings across the UAE with salary, working hours and requirements for each role.', icon: 'briefcase', href: '/domestic-jobs' },
+  { title: 'Send your CV', text: 'Can’t see the right role? Send your CV and our recruiters will contact you when a matching job opens.', icon: 'user', href: '/apply-job' },
+] as const
+
+const featured = ['engineering-works', 'hospitality', 'health-care'].map(slug => sectors.find(s => s.href.endsWith(slug))!)
 
 const h2 = 'display text-[clamp(2.6rem,5vw,4.25rem)] [text-wrap:balance]'
 
@@ -24,17 +32,17 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/50 to-navy/5 sm:bg-none sm:bg-[radial-gradient(ellipse_at_center,rgb(10_15_28/0.25),rgb(10_15_28/0.7))]" />
           <div className="wrap relative pb-9 pt-28 sm:py-24 sm:text-center">
             <h1 className="display animate-rise max-w-5xl text-[clamp(3.4rem,14vw,6rem)] leading-[0.92] text-white [text-wrap:balance] sm:mx-auto">
-              Immigration & recruitment, <em className="text-gold">from Dubai</em>
+              Recruitment & manpower, <em className="text-gold">from Dubai</em>
             </h1>
             <p className="animate-rise mt-5 text-[17px] leading-snug text-white/85 [animation-delay:150ms] sm:hidden">
-              Visas, PR and jobs across 6 destinations, since 1998.
+              Skilled people for employers in the UAE and overseas.
             </p>
             <p className="animate-rise mx-auto mt-7 hidden max-w-2xl text-lg leading-relaxed text-white/90 [animation-delay:150ms] sm:block">
-              Founded by immigration lawyers in 1998, we guide professionals, workers and families to Canada, Australia, the UK, the US, New Zealand and Europe.
+              We connect employers with skilled, semi-skilled and professional staff, and help job seekers find real roles in the UAE and abroad.
             </p>
             <div className="animate-rise mt-8 flex flex-col justify-center gap-3 [animation-delay:300ms] sm:mt-10 sm:flex-row">
-              <Link href="/contact" className="btn btn-gold min-h-14 w-full text-base sm:w-auto">Book a free consultation<Icon name="arrow" className="size-5" /></Link>
-              <Link href="#destinations" className="btn btn-light hidden sm:inline-flex">Explore destinations</Link>
+              <Link href="/contact" className="btn btn-gold min-h-14 w-full text-base sm:w-auto">Hire staff<Icon name="arrow" className="size-5" /></Link>
+              <Link href="/international-jobs" className="btn btn-light hidden sm:inline-flex">Browse jobs</Link>
             </div>
           </div>
         </div>
@@ -57,11 +65,11 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="destinations" aria-label="Destinations" className="mt-2 overflow-hidden bg-sand py-8 sm:mt-4">
+      <section id="sectors" aria-label="Sectors we recruit for" className="mt-2 overflow-hidden bg-sand py-8 sm:mt-4">
         <div className="flex w-max animate-marquee hover:[animation-play-state:paused]">
           {[0, 1].map(k => (
             <ul key={k} aria-hidden={k === 1} className="flex shrink-0 items-center">
-              {visas.map(v => (
+              {sectors.map(v => (
                 <li key={v.href} className="flex items-center">
                   <Link href={v.href} tabIndex={k === 1 ? -1 : undefined} className="px-10 font-serif text-4xl text-navy transition-colors hover:text-gold-deep lg:text-5xl">{v.label}</Link>
                   <span className="size-2 rounded-full bg-gold" />
@@ -75,41 +83,43 @@ export default function Home() {
       <section className="py-24 lg:py-36">
         <div className="wrap grid gap-10 lg:grid-cols-[1.25fr_1fr] lg:items-end lg:gap-20">
           <h2 className="display text-[clamp(2.8rem,5.6vw,5rem)] leading-[1] [text-wrap:balance]">
-            Founded by immigration lawyers in <span className="text-gold-deep">1998</span>. Still guiding families from Dubai.
+            The right people, <span className="text-gold-deep">placed</span> in the right roles, from Dubai.
           </h2>
           <div className="grid gap-5 text-lg leading-relaxed text-muted">
-            <p>Slingshot Consultancy is an immigration and recruitment firm. For over 25 years we have provided hassle-free immigration services to countries like Canada and Australia.</p>
-            <p>We also recruit skilled manpower for employers in the UAE and overseas, across engineering, construction, oil and gas, hospitality, health care and more.</p>
-            <Link href="/contact" className="btn btn-gold mt-3 justify-self-start">Talk to an advisor<Icon name="arrow" className="size-5" /></Link>
+            <p>Slingshot Consultancy is a recruitment agency in Al Garhoud, Dubai. We source, screen and place skilled manpower for employers in the UAE and overseas.</p>
+            <p>We work across engineering, construction, oil and gas, facility management, automobile, hospitality and health care, and we help job seekers apply for verified openings.</p>
+            <Link href="/contact" className="btn btn-gold mt-3 justify-self-start">Talk to a recruiter<Icon name="arrow" className="size-5" /></Link>
           </div>
         </div>
       </section>
 
-      <StickySplit image={media.meeting} alt="Two women talking over coffee at a table">
+      <StickySplit image={media.meeting} alt="Two people talking over coffee at a table">
         <Panel>
-          <h2 className={h2}>Canada PR through nomination</h2>
-          <p className="mt-6 text-lg leading-relaxed text-muted">Unlock your pathway to Canadian Permanent Residency through Provincial Nominee Programs (PNPs). Our experienced immigration consultants offer reliable, step-by-step guidance to help you reach your immigration goals with confidence.</p>
+          <h2 className={h2}>Manpower for every sector we serve</h2>
+          <p className="mt-6 text-lg leading-relaxed text-muted">Tell us the roles, numbers and salary. We source candidates, check their experience and documents, and send you a shortlist ready for interview.</p>
           <ul className="mt-8 grid gap-3 sm:grid-cols-2">
-            {canadaPrograms.map(p => (
-              <li key={p} className="flex items-center gap-3 rounded-xl bg-ivory px-4 py-4 text-[15px] font-medium">
-                <span className="grid size-8 shrink-0 place-items-center rounded-full bg-gold-soft text-gold-deep"><Icon name="check" className="size-4" /></span>
-                {p}
+            {sectors.map(p => (
+              <li key={p.href}>
+                <Link href={p.href} className="flex items-center gap-3 rounded-xl bg-ivory px-4 py-4 text-[15px] font-medium transition-colors hover:bg-sand">
+                  <span className="grid size-8 shrink-0 place-items-center rounded-full bg-gold-soft text-gold-deep"><Icon name="check" className="size-4" /></span>
+                  {p.label}
+                </Link>
               </li>
             ))}
           </ul>
-          <Link href="/visa-and-immigration-services/canada" className="btn btn-gold mt-10 self-start">Explore Canada PR<Icon name="arrow" className="size-5" /></Link>
+          <Link href="/contact" className="btn btn-gold mt-10 self-start">Send your requirement<Icon name="arrow" className="size-5" /></Link>
         </Panel>
         <Panel>
-          <h2 className={h2}>Canada immigration pathways</h2>
-          <p className="mt-6 text-lg leading-relaxed text-muted">Every route to Canada has its own rules. We match your profile to the program that fits, then prepare and file every step with you.</p>
+          <h2 className={h2}>How hiring with us works</h2>
+          <p className="mt-6 text-lg leading-relaxed text-muted">One recruiter handles your requirement from the first call until your new staff arrive, and keeps you updated at every step.</p>
           <ul className="mt-8 grid gap-x-8 sm:grid-cols-2">
-            {canadaPathways.map(p => (
+            {steps.map(p => (
               <li key={p} className="flex min-h-14 items-center gap-3 border-b border-navy/10 text-[15px]">
                 <Icon name="arrow" className="size-4 shrink-0 text-gold-deep" />{p}
               </li>
             ))}
           </ul>
-          <Link href="/investment-programs" className="btn btn-gold mt-10 self-start">Explore investment programs<Icon name="arrow" className="size-5" /></Link>
+          <Link href="/contact" className="btn btn-gold mt-10 self-start">Start hiring<Icon name="arrow" className="size-5" /></Link>
         </Panel>
       </StickySplit>
 
@@ -117,7 +127,7 @@ export default function Home() {
         <div className="wrap grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
           <div className="lg:sticky lg:top-32 lg:self-start">
             <h2 className={h2}>Why people choose Slingshot</h2>
-            <p className="mt-6 max-w-md text-lg leading-relaxed text-muted">Our process ensures a smooth immigration journey. From consultation to completion, we give clear guidance and keep you informed, so the experience is efficient and stress-free.</p>
+            <p className="mt-6 max-w-md text-lg leading-relaxed text-muted">Whether you are hiring one specialist or a full team, we keep the process clear, quick and fair for employers and candidates alike.</p>
           </div>
           <dl className="border-t border-navy/15">
             {reasons.map(r => (
@@ -136,20 +146,20 @@ export default function Home() {
         <div className="wrap">
           <div className="flex flex-col gap-4 border-b border-white/10 pb-10 lg:flex-row lg:items-end lg:justify-between">
             <h2 className={`${h2} text-white`}>What our clients say</h2>
-            <p className="max-w-md text-white/65">Our qualified and dependable consultants help you get the most out of your immigration.</p>
+            <p className="max-w-md text-white/65">What employers say about working with our recruitment team.</p>
           </div>
           <div className="mt-14"><Testimonials /></div>
         </div>
       </section>
 
-      <StickySplit image={media.family} alt="A family walking along the beach at sunset" side="right" tone="bg-ivory">
+      <StickySplit image={media.family} alt="People walking along the beach at sunset" side="right" tone="bg-ivory">
         <Panel>
-          <h2 className={h2}>Immigration tools, guided by experts</h2>
-          <p className="mt-6 text-lg leading-relaxed text-muted">We give you skilled staff to help you get the most out of your immigration. Our qualified and dependable consultants run each tool with you.</p>
+          <h2 className={h2}>Looking for work?</h2>
+          <p className="mt-6 text-lg leading-relaxed text-muted">Browse current openings in the UAE and overseas, or send your CV so our recruiters can match you to the next role that fits.</p>
           <ul className="mt-10 border-t border-navy/12">
-            {tools.map(t => (
+            {seeker.map(t => (
               <li key={t.title}>
-                <Link href="/contact" className="group flex gap-5 border-b border-navy/12 py-6 transition-colors hover:bg-white/60 sm:px-3">
+                <Link href={t.href} className="group flex gap-5 border-b border-navy/12 py-6 transition-colors hover:bg-white/60 sm:px-3">
                   <Icon name={t.icon} className="mt-1 size-6 shrink-0 text-gold-deep" />
                   <span>
                     <span className="flex items-center gap-2 font-serif text-2xl leading-tight">{t.title}<Icon name="arrow" className="size-4 text-gold-deep transition-transform group-hover:translate-x-1" /></span>
@@ -161,9 +171,9 @@ export default function Home() {
           </ul>
         </Panel>
         <Panel>
-          <h2 className={h2}>Visa, recruitment and training services</h2>
-          <div className="mt-12 grid gap-10 sm:grid-cols-3">
-            {[{ t: 'Visa & Immigration', l: visas }, { t: 'Recruitment', l: sectors }, { t: 'Programs', l: programs }].map(col => (
+          <h2 className={h2}>Recruitment services and careers</h2>
+          <div className="mt-12 grid gap-10 sm:grid-cols-2">
+            {[{ t: 'Recruitment', l: sectors }, { t: 'Careers', l: [...careers, { label: 'Apply for a Job', href: '/apply-job' }] }].map(col => (
               <div key={col.t}>
                 <h3 className="text-sm font-semibold text-gold-deep">{col.t}</h3>
                 <ul className="mt-3 grid">
@@ -178,29 +188,31 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <Link href="/contact" className="btn btn-gold mt-12 self-start">Get a free assessment<Icon name="arrow" className="size-5" /></Link>
+          <Link href="/contact" className="btn btn-gold mt-12 self-start">Hire staff<Icon name="arrow" className="size-5" /></Link>
         </Panel>
       </StickySplit>
 
-      <CtaBand title="Start your journey" button="Get your free assessment" />
+      <CtaBand />
 
       <Faq />
 
       <section className="bg-sand py-24 lg:py-32">
         <div className="wrap">
           <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
-            <h2 className={h2}>World immigration news and updates</h2>
-            <Link href="/contact" className="btn btn-outline shrink-0 self-start sm:self-auto">Ask about your case</Link>
+            <h2 className={h2}>Sectors we recruit for</h2>
+            <Link href="/contact" className="btn btn-outline shrink-0 self-start sm:self-auto">Discuss your requirement</Link>
           </div>
           <ul className="mt-14 grid gap-4 md:grid-cols-3">
-            {news.map(n => (
-              <li key={n.title} className="zoom group relative isolate flex aspect-[454/584] items-end overflow-hidden rounded-[14px] bg-navy">
-                <Image src={n.image} alt="" fill sizes="(min-width: 768px) 33vw, 100vw" className="-z-10 object-cover" />
-                <div className="absolute inset-0 -z-10 bg-gradient-to-t from-navy/90 via-navy/25 to-transparent" />
-                <div className="p-7">
-                  <h3 className="display text-[2.1rem] leading-[1.02] text-white">{n.title}</h3>
-                  <p className="mt-3 text-sm text-white/70">{n.tag}</p>
-                </div>
+            {featured.map(n => (
+              <li key={n.href}>
+                <Link href={n.href} className="zoom group relative isolate flex aspect-[454/584] items-end overflow-hidden rounded-[14px] bg-navy">
+                  <Image src={n.image!} alt="" fill sizes="(min-width: 768px) 33vw, 100vw" className="-z-10 object-cover" />
+                  <div className="absolute inset-0 -z-10 bg-gradient-to-t from-navy/90 via-navy/25 to-transparent" />
+                  <div className="p-7">
+                    <h3 className="display text-[2.1rem] leading-[1.02] text-white">{n.label}</h3>
+                    <p className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-gold">View sector<Icon name="arrow" className="size-4 transition-transform group-hover:translate-x-1" /></p>
+                  </div>
+                </Link>
               </li>
             ))}
           </ul>

@@ -30,17 +30,7 @@ export const media = {
   subway: '/media/subway.webp',
 }
 
-const visaBase = '/visa-and-immigration-services/'
 const recruitBase = '/domestic-and-overseas-recruitment/'
-
-export const visas: NavLink[] = [
-  { label: 'US', href: visaBase + 'us', image: media.flags },
-  { label: 'UK', href: visaBase + 'uk', image: media.subway },
-  { label: 'Canada', href: visaBase + 'canada', image: media.airport },
-  { label: 'Australia', href: visaBase + 'australia', image: media.family },
-  { label: 'New Zealand', href: visaBase + 'new-zealand', image: media.families },
-  { label: 'Europe', href: visaBase + 'europe', image: media.couple },
-]
 
 export const sectors: NavLink[] = [
   { label: 'Engineering Works', href: recruitBase + 'engineering-works', image: media.construction },
@@ -52,33 +42,22 @@ export const sectors: NavLink[] = [
   { label: 'Health Care', href: recruitBase + 'health-care', image: media.professionals },
 ]
 
-export const programs: NavLink[] = [
-  { label: 'Investment Programs', href: '/investment-programs', image: media.meeting },
-  { label: 'English Training Program', href: '/english-training-program', image: media.subway },
-]
-
 export const careers: NavLink[] = [
   { label: 'Domestic Jobs', href: '/domestic-jobs' },
   { label: 'International Jobs', href: '/international-jobs' },
 ]
 
 export const menu: NavGroup[] = [
-  { label: 'Visa & Immigration', items: visas },
   { label: 'Recruitment', items: sectors },
-  { label: 'Programs', items: programs },
-  { label: 'Careers', items: careers },
+  { label: 'Careers', items: [...careers, { label: 'Apply for a Job', href: '/apply-job' }] },
   { label: 'Contact', href: '/contact' },
 ]
 
-export const canadaPrograms = ['Atlantic Immigration Program', 'Canada Express Entry', 'Provincial Nominee Program', 'Rural and Northern Immigration Pilot']
-
-export const canadaPathways = ['Express Entry', 'Provincial Nominee Programs', 'Federal Programs – AIP', 'Federal Programs – RNRP', 'Federal Skilled Worker Program', 'Federal Skilled Trades Program', 'Quebec immigration programs']
-
 export const reasons = [
-  { title: 'Long standing', text: 'We stepped in 25 years ago and are still touching people across countries with dreams of working or migrating abroad. A strong group of veterans backs our team to boost your visa success.' },
-  { title: 'Success stories', text: 'Our expert team of immigration and recruitment consultants is the backbone of making 1000s of successful visas.' },
-  { title: 'Professional service', text: 'We offer personalized consultations by assisting in choosing the right program for the right person. Transparency and legitimacy are our brand identity now and forever.' },
-  { title: 'We are registered', text: 'Legitimacy begins with being registered. Slingshot Consultancy is a certified organization eligible to provide services for immigration and recruitment.' },
+  { title: 'Screened candidates', text: 'Every candidate is interviewed and checked against your job description before you see a CV, so you only meet people who fit the role.' },
+  { title: 'Sector focus', text: 'We recruit for engineering works, facility management, civil and construction, oil and gas, automobile, hospitality and health care.' },
+  { title: 'Clear process', text: 'From requirement to arrival, you know what happens next: shortlisting, interviews, offer, visa, medical and travel.' },
+  { title: 'One point of contact', text: 'A dedicated recruiter handles your requirement end to end and keeps you updated at every step.' },
 ]
 
 export const testimonials = [
@@ -87,22 +66,12 @@ export const testimonials = [
   { name: 'Brooklyn Simmons', role: 'Special Advisor', quote: 'Their maintenance services are thorough, and their products are built to last, improve efficiency across board.' },
 ]
 
-export const tools = [
-  { title: 'PNP Finder', text: 'PNP finder helps you find the Provincial Nominee Program status of all the provinces and territories in Canada which are presently active.', icon: 'map' },
-  { title: 'Canada CRS Calculator', text: 'CRS Calculator helps you calculate the Comprehensive Ranking System (CRS) score with the help of our immigration experts.', icon: 'calc' },
-  { title: 'Australia PR Calculator', text: 'Australia PR Calculator can help you find your possibilities of obtaining a PR with the help of our immigration experts.', icon: 'globe' },
-] as const
-
-export const news = [
-  { title: 'The Human Rights and Democracy Programme', tag: 'Immigration news', image: media.airport },
-  { title: 'Project Concepts Or Related Queries Should Be', tag: 'Updates', image: media.flags },
-  { title: 'Customers Applying for a Priority Visas (PVs)', tag: 'Visa news', image: media.subway },
-]
+export const steps = ['Share your requirement', 'Sourcing and shortlisting', 'Interviews and trade tests', 'Offer, visa and medical', 'Travel and arrival']
 
 export const faqs = [
-  { q: 'When was Slingshot Consultancy founded?', a: 'Slingshot Consultancy was established by a group of immigration lawyers in 1998, and has been providing hassle-free immigration and recruitment services from Dubai ever since.' },
-  { q: 'Which countries can you help me move to?', a: 'We handle visa and immigration services for the US, the UK, Canada, Australia, New Zealand and Europe, and recruit staff for employers in the UAE and overseas.' },
-  { q: 'Are you a registered consultancy?', a: 'Yes. Slingshot Consultancy is a certified organization eligible to provide services for immigration and recruitment. Transparency and legitimacy are our brand identity.' },
-  { q: 'Do you recruit staff for employers?', a: 'Yes. Our domestic and overseas recruitment team supplies skilled manpower for engineering works, facility management, civil and construction, oil and gas, automobile, hospitality and health care.' },
-  { q: 'How do I get started?', a: `Get a free assessment. Call ${'+971 04 576 0814'}, email info@slingshot.ae or send us a message, and an advisor will guide you to the right program. Our office is open 09:00 am to 06:00 pm.` },
+  { q: 'What kind of staff do you recruit?', a: 'Skilled, semi-skilled and professional staff for engineering works, facility management, civil and construction, oil and gas, automobile, hospitality and health care.' },
+  { q: 'Do you recruit for the UAE and overseas?', a: 'Yes. We fill roles with employers in the UAE and overseas, and we place candidates from many countries into those roles.' },
+  { q: 'How do I hire staff through Slingshot?', a: 'Send us your requirement with the role, number of people, salary and location. A recruiter will reply with the next steps and a timeline.' },
+  { q: 'How do I apply for a job?', a: 'Browse the domestic and international jobs and press Apply now, or send your CV through the application form. Our team will contact you if your profile matches a role.' },
+  { q: 'How do I get in touch?', a: `Call ${'+971 04 576 0814'}, email info@slingshot.ae or send us a message. Our office in Al Garhoud, Dubai is open 09:00 am to 06:00 pm.` },
 ]

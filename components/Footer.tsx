@@ -1,14 +1,12 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { careers, contact, programs, sectors, visas } from '@/lib/site'
+import { careers, contact, sectors } from '@/lib/site'
 import { Icon } from './Icon'
 import { Newsletter } from './Newsletter'
 
 const columns = [
-  { title: 'Visa & Immigration', links: visas },
   { title: 'Recruitment', links: sectors },
-  { title: 'Programs', links: programs },
-  { title: 'Careers', links: [...careers, { label: 'Contact Us', href: '/contact' }] },
+  { title: 'Careers', links: [...careers, { label: 'Apply for a Job', href: '/apply-job' }, { label: 'Contact Us', href: '/contact' }] },
 ]
 
 export function Footer() {
@@ -20,14 +18,14 @@ export function Footer() {
           <Link href="/" className="inline-block" aria-label="Slingshot Consultancy, home">
             <Image src="/logo-white.png" alt="Slingshot Consultancy" width={1309} height={320} className="h-16 w-auto" />
           </Link>
-          <p className="mt-6 max-w-sm font-serif text-3xl leading-tight">Your global journey starts here. Trusted visa experts in Dubai.</p>
+          <p className="mt-6 max-w-sm font-serif text-3xl leading-tight">Skilled people for employers in the UAE and overseas.</p>
           <div className="mt-8">
             <p className="text-sm font-semibold">Subscribe to our newsletter</p>
             <p className="mt-1 text-sm text-white/60">Enter your email address to get the latest updates and offers from us.</p>
             <Newsletter />
           </div>
         </div>
-        <div className="grid grid-cols-2 gap-10 sm:grid-cols-4">
+        <div className="grid grid-cols-2 gap-10">
           {columns.map(col => (
             <div key={col.title}>
               <p className="eyebrow text-gold">{col.title}</p>

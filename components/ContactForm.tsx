@@ -1,10 +1,10 @@
 'use client'
 
 import { useState } from 'react'
-import { contact, programs, sectors, visas } from '@/lib/site'
+import { contact, sectors } from '@/lib/site'
 
 type Fields = { name: string; email: string; phone: string; service: string; message: string }
-const services = [...visas.map(v => `${v.label} visa & immigration`), ...sectors.map(s => `Recruitment: ${s.label}`), ...programs.map(p => p.label), 'Job application', 'Something else']
+const services = ['Hire staff', ...sectors.map(s => `Recruitment: ${s.label}`), 'Job application', 'Something else']
 
 export function ContactForm({ service = '', message = '', submitLabel = 'Send message' }: { service?: string; message?: string; submitLabel?: string }) {
   const [f, setF] = useState<Fields>({ name: '', email: '', phone: '', service, message })
