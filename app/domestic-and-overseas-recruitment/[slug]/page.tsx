@@ -20,7 +20,7 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
   return (
     <ArticlePage
       kind="article"
-      meta={[{ label: 'Service', value: 'Recruitment' }, { label: 'Sector', value: nav.label }, { label: 'Office', value: 'Al Garhoud, Dubai' }]}
+      meta={[{ label: 'Service', value: 'Recruitment' }, { label: 'Sector', value: nav.label }, { label: 'Based in', value: 'Dubai, UAE' }]}
       article={articles[slug]}
       image={nav.image!}
       crumbs={[{ label: 'Home', href: '/' }, { label: 'Recruitment' }, { label: nav.label }]}

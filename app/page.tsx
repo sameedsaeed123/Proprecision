@@ -86,7 +86,7 @@ export default function Home() {
             The right people, <span className="text-gold-deep">placed</span> in the right roles, from Dubai.
           </h2>
           <div className="grid gap-5 text-lg leading-relaxed text-muted">
-            <p>Slingshot Consultancy is a recruitment agency in Al Garhoud, Dubai. We source, screen and place skilled manpower for employers in the UAE and overseas.</p>
+            <p>Slingshot Consultancy is a recruitment agency in Dubai. We source, screen and place skilled manpower for employers in the UAE and overseas.</p>
             <p>We work across engineering, construction, oil and gas, facility management, automobile, hospitality and health care, and we help job seekers apply for verified openings.</p>
             <Link href="/contact" className="btn btn-gold mt-3 justify-self-start">Talk to a recruiter<Icon name="arrow" className="size-5" /></Link>
           </div>

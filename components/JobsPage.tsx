@@ -8,7 +8,7 @@ export function JobsPage({ type, title, image }: { type: 'domestic' | 'internati
   const list = jobs.filter(j => j.type === type)
   return (
     <>
-      <PageHero kind="article" title={title} lede={type === 'domestic' ? 'Current openings in the UAE, with salary, hours and requirements for each role.' : 'Current openings across Europe, with salary, benefits and visa processing time for each role.'} image={image} crumbs={[{ label: 'Home', href: '/' }, { label: 'Careers' }, { label: title }]} meta={[{ label: 'Openings', value: String(list.length) }, { label: 'Countries', value: String(new Set(list.map(j => j.fields.Recruitment).filter(Boolean)).size || 1) }, { label: 'Office', value: 'Al Garhoud, Dubai' }]} />
+      <PageHero kind="article" title={title} lede={type === 'domestic' ? 'Current openings in the UAE, with salary, hours and requirements for each role.' : 'Current openings across Europe, with salary, benefits and visa processing time for each role.'} image={image} crumbs={[{ label: 'Home', href: '/' }, { label: 'Careers' }, { label: title }]} meta={[{ label: 'Openings', value: String(list.length) }, { label: 'Countries', value: String(new Set(list.map(j => j.fields.Recruitment).filter(Boolean)).size || 1) }, { label: 'Based in', value: 'Dubai, UAE' }]} />
       <section className="wrap py-16 lg:py-24">
         <nav aria-label="Job type" className="mb-8 flex gap-2">
           {careers.map(c => (

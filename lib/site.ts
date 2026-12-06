@@ -6,11 +6,9 @@ export const summary = (a?: Article) => {
 }
 
 export const contact = {
-  phone: '+971 04 576 0814',
-  tel: '+971045760814',
+  phone: '+971 58 861 3994',
+  tel: '+971588613994',
   email: 'info@slingshot.ae',
-  address: 'Office No: 3, 3rd Floor, Liberty Building, Al Garhoud, Dubai, UAE',
-  po: 'P.O. Box: 88458',
   hours: '09:00 am to 06:00 pm',
 }
 
@@ -73,5 +71,5 @@ export const faqs = [
   { q: 'Do you recruit for the UAE and overseas?', a: 'Yes. We fill roles with employers in the UAE and overseas, and we place candidates from many countries into those roles.' },
   { q: 'How do I hire staff through Slingshot?', a: 'Send us your requirement with the role, number of people, salary and location. A recruiter will reply with the next steps and a timeline.' },
   { q: 'How do I apply for a job?', a: 'Browse the domestic and international jobs and press Apply now, or send your CV through the application form. Our team will contact you if your profile matches a role.' },
-  { q: 'How do I get in touch?', a: `Call ${'+971 04 576 0814'}, email info@slingshot.ae or send us a message. Our office in Al Garhoud, Dubai is open 09:00 am to 06:00 pm.` },
+  { q: 'How do I get in touch?', a: `Call or WhatsApp +971 58 861 3994, email info@slingshot.ae or send us a message. We are available 09:00 am to 06:00 pm.` },
 ]

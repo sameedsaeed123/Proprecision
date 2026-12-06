@@ -41,10 +41,9 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="wrap grid gap-6 border-b border-white/10 py-10 text-[15px] text-white/75 md:grid-cols-4">
+      <div className="wrap grid gap-6 border-b border-white/10 py-10 text-[15px] text-white/75 md:grid-cols-3">
         <a href={`tel:${contact.tel}`} className="flex min-h-11 items-center gap-3 hover:text-white"><Icon name="phone" className="size-5 shrink-0 text-gold" />{contact.phone}</a>
         <a href={`mailto:${contact.email}`} className="flex min-h-11 items-center gap-3 break-all hover:text-white"><Icon name="mail" className="size-5 shrink-0 text-gold" />{contact.email}</a>
-        <p className="flex items-start gap-3"><Icon name="pin" className="mt-0.5 size-5 shrink-0 text-gold" />{contact.address}, {contact.po}</p>
         <p className="flex items-start gap-3"><Icon name="clock" className="mt-0.5 size-5 shrink-0 text-gold" />Office hours {contact.hours}</p>
       </div>
 
