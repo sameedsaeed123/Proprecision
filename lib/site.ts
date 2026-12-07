@@ -59,9 +59,9 @@ export const reasons = [
 ]
 
 export const testimonials = [
-  { name: 'Oliver Spaltn', role: 'CEO at D.B.A Pvt. Ltd', quote: "Their team's expertise and commitment to quality helped us improve efficiency across the board." },
-  { name: 'Ronald Richards', role: 'Finance Manager', quote: "We've seen measurable improvements in productivity and couldn't be happier with the results." },
-  { name: 'Brooklyn Simmons', role: 'Special Advisor', quote: 'Their maintenance services are thorough, and their products are built to last, improve efficiency across board.' },
+  { name: 'HR Manager', role: 'Facility management company, Dubai', quote: 'We needed twenty technicians in a few weeks. Slingshot sent a screened shortlist, arranged the trade tests and kept us updated until every worker arrived on site.' },
+  { name: 'Operations Director', role: 'Hospitality group, UAE', quote: 'Every candidate they put forward matched the brief. It saved our team weeks of interviews, and the people they placed are still with us.' },
+  { name: 'Site Engineer', role: 'Placed in civil and construction', quote: 'They explained every step, from the interview to the visa and medical, and I always knew what came next. Within a month I started my new job.' },
 ]
 
 export const steps = ['Share your requirement', 'Sourcing and shortlisting', 'Interviews and trade tests', 'Offer, visa and medical', 'Travel and arrival']
